@@ -90,7 +90,13 @@ def clasificar(velas: pd.DataFrame, intervalo_minutos: int, as_of: object, regla
     # Solo se analiza el último tramo consecutivo: un tramo cortado invalida la señal.
     recientes = df.index[-min(len(df), reglas.ema_lenta + 10):]
     gaps = recientes.to_series().diff().iloc[1:]
-    if not (gaps == pd.Timedelta(minutes=intervalo_minutos)).all():
+    if intervalo_minutos == 1440:
+        # D1 OTC tiene pausas de fin de semana y festivos: no inventamos barras.
+        # Hasta 4 días calendario se consideran pausa de sesión; lapsos mayores bloquean.
+        continuidad = (gaps >= pd.Timedelta(days=1)) & (gaps <= pd.Timedelta(days=4))
+    else:
+        continuidad = gaps == pd.Timedelta(minutes=intervalo_minutos)
+    if not bool(continuidad.all()):
         return {**base, "estado": "DATOS_DISCONTINUOS", "motivo": "Huecos en la ventana reciente"}
     close = df.close
     ema_fast = close.ewm(span=reglas.ema_rapida, adjust=False).mean()
