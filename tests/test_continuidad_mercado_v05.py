@@ -37,3 +37,25 @@ class CalendarTest(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+
+class MaintenancePauseTest(unittest.TestCase):
+    def test_m5_october_daily_pause_allowed(self):
+        d = pd.date_range('2026-10-26T14:00:00Z','2026-10-26T20:55:00Z',freq='5min')
+        d2=pd.date_range('2026-10-26T22:00:00Z',periods=130,freq='5min')
+        t=d.append(d2)
+        # Cut with a trailing 99-bar window containing exactly one 65m pause.
+        x=clasificar(frame(t),5,t[-1]+pd.Timedelta(minutes=5))
+        self.assertNotEqual(x['estado'],'DATOS_DISCONTINUOS')
+
+    def test_h1_november_daily_pause_allowed(self):
+        a=pd.date_range('2026-11-02T00:00:00Z','2026-11-02T21:00:00Z',freq='1h')
+        b=pd.date_range('2026-11-02T23:00:00Z',periods=125,freq='1h')
+        t=a.append(b)
+        x=clasificar(frame(t),60,t[-1]+pd.Timedelta(hours=1))
+        self.assertNotEqual(x['estado'],'DATOS_DISCONTINUOS')
+
+    def test_during_day_two_hour_hole_blocks(self):
+        t=pd.date_range('2026-11-02T00:00:00Z',periods=120,freq='1h')
+        t=t.delete(-20)
+        x=clasificar(frame(t),60,t[-1]+pd.Timedelta(hours=1))
+        self.assertEqual(x['estado'],'DATOS_DISCONTINUOS')

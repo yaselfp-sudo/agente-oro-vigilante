@@ -18,7 +18,7 @@ import pandas as pd
 
 from regimen_v05 import INTERVALOS_MIN, clasificar, clasificar_multitemporal
 
-SOURCE = "Dukascopy public historical feed via dukascopy-node@1.51.1"
+SOURCE = "Touhid-HZ/xauusd-tick-data-2026 (public GitHub tick archive; claims Dukascopy origin, not independently verified)"
 NAMES = {name: f"XAUUSD_{name}_bid.csv" for name in ("M5", "H1", "H4")}
 NAMES["D1"] = "XAUUSD_D1_mid.csv"
 MAX_SIZE = 22_000_000

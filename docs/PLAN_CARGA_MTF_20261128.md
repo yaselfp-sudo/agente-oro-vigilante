@@ -14,7 +14,7 @@
 ## Calidad y trazabilidad
 
 1. Validar OHLC positivos, finitos, high/low, tiempo de apertura exacto en rejilla UTC, secuencia ascendente, duplicados y velas cerradas al `as_of`.
-2. No rellenar faltantes. Para intradía aceptar solo pausas esperadas viernes/sábado a domingo/lunes inferiores a 76 horas; huecos faltantes durante días laborables **bloquean** la etiqueta.
+2. No rellenar faltantes. Para intradía aceptar pausas semanales viernes/sábado a domingo/lunes inferiores a 76 horas **y** las pausas de mantenimiento diarias observadas: en octubre 2026 de 21:00 a 22:00 UTC y en noviembre de 22:00 a 23:00 UTC. Solo se autorizan los saltos exactos de horas de apertura correspondientes; cualquier otro hueco laborable **bloquea** la etiqueta.
 3. Comprobar la aritmética de H1/H4 agregadas desde M5 **completos**; estos checks no son verificación de fuente independiente. D1 MID no es una cotización BID. El archivo no cubre 23–27 noviembre.
 4. Generar informe JSON con SHA-256 por descarga y clasificaciones `NO_OPERAR`; generar CSV normalizados para auditoría.
 5. Reproducir los cortes históricos del 9, 13, 18, 20 y 27 de noviembre sin utilizar velas posteriores.

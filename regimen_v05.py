@@ -99,12 +99,25 @@ def clasificar(velas: pd.DataFrame, intervalo_minutos: int, as_of: object, regla
         pausas_semana = []
         for anterior, posterior in zip(recientes[:-1], recientes[1:]):
             pausa = posterior - anterior
-            # Mercado OTC: viernes/sábado a domingo/lunes es cierre semanal.
-            # No se fabrican barras planas; un hueco laborable bloquea.
-            pausas_semana.append(
+            # Solo cierres semanales y mantenimiento diario documentado.
+            # En octubre 2026: 21:00-22:00 UTC; noviembre: 22:00-23:00 UTC.
+            semanal = (
                 anterior.weekday() in (4, 5) and posterior.weekday() in (6, 0)
                 and duracion < pausa <= pd.Timedelta(hours=76)
             )
+            mantenimiento = (
+                anterior.date() == posterior.date()
+                and anterior.weekday() in (0, 1, 2, 3)
+                and (
+                    (intervalo_minutos == 5 and anterior.minute == 55
+                     and posterior.minute == 0 and
+                     (anterior.hour, posterior.hour) in ((20, 22), (21, 23)))
+                    or (intervalo_minutos == 60 and anterior.minute == 0
+                        and posterior.minute == 0 and
+                        (anterior.hour, posterior.hour) in ((20, 22), (21, 23)))
+                )
+            )
+            pausas_semana.append(semanal or mantenimiento)
         continuidad = (gaps == duracion) | pd.Series(
             pausas_semana, index=gaps.index, dtype=bool
         )
