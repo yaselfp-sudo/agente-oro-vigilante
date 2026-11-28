@@ -19,7 +19,8 @@ import pandas as pd
 from regimen_v05 import INTERVALOS_MIN, clasificar, clasificar_multitemporal
 
 SOURCE = "Dukascopy public historical feed via dukascopy-node@1.51.1"
-NAMES = {name: f"XAUUSD_{name}_bid.csv" for name in INTERVALOS_MIN}
+NAMES = {name: f"XAUUSD_{name}_bid.csv" for name in ("M5", "H1", "H4")}
+NAMES["D1"] = "XAUUSD_D1_mid.csv"
 MAX_SIZE = 22_000_000
 
 
@@ -79,7 +80,7 @@ def cargar_csv(path: Path, *, timeframe: str, as_of: object) -> Cargado:
         "marco": timeframe,
         "nombre": path.name,
         "sha256_csv": hashlib.sha256(raw).hexdigest(),
-        "lado": "BID", "moneda": "USD por onza troy", "intervalo_minutos": minutes,
+        "lado": "MID" if timeframe == "D1" else "BID", "moneda": "USD por onza troy", "intervalo_minutos": minutes,
         "barras_descargadas": len(frame), "barras_cerradas": len(filtered),
         "barras_incompletas_descartadas": int((~closed).sum()),
         "inicio_utc": str(filtered.index[0]), "ultima_apertura_utc": str(filtered.index[-1]),
@@ -156,11 +157,13 @@ def ejecutar(input_dir: Path, output_dir: Path, *, as_of: object | None = None) 
                                       ("estado", "regimen", "ruptura", "precio_cierre", "ultima_vela_cerrada_utc")}
                                     for name, r in results["marcos"].items()}})
     comparisons = comparar_marcos(frames)
+    comparisons["independencia"] = False
+    comparisons["nota"] = "H1/H4 agregados del mismo M5, chequeo aritmético y no fuente independiente"
     last_by_frame = {n: d.meta["ultimo_cierre_calculado_utc"] for n, d in loaded.items()}
     report = {
         "version": "v0.5-multitemporal-investigacion",
         "as_of_utc": now.isoformat(), "fuente": SOURCE,
-        "tipo": "XAUUSD OTC histórico, BID; no GC=F, no precio medio ni ejecución real",
+        "tipo": "XAUUSD OTC histórico: M5/H1/H4 BID derivado de ticks; D1 MID archivo público; no GC=F ni ejecución real",
         "autorizacion_real": False, "autorizacion_paper": False,
         "operaciones_ejecutadas": 0, "rentabilidad_validada": False,
         "marcos_sin_datos": missing, "archivos": {n: x.meta for n, x in loaded.items()},
@@ -169,7 +172,8 @@ def ejecutar(input_dir: Path, output_dir: Path, *, as_of: object | None = None) 
         "coherencia_intertemporal": comparisons,
         "muestras_historicas": snapshots,
         "advertencias": [
-            "Los datos se atribuyen a Dukascopy; comprobar licencia, feed y reproducibilidad con el proveedor.",
+            "Los datos se atribuyen a Dukascopy mediante repositorio público, no contrastados con el banco ni bróker.",
+            "D1 MID no es el mismo lado de cotización que M5/H1/H4 BID.",
             "Bid OHLC no son precios de ejecución short/long: falta ask, spread, comisiones y financiación.",
             "El mercado cierra el fin de semana: la antigüedad a sábado no es una señal actual.",
             "No se han escogido ni validado reglas de entrada/salida o un backtest de rentabilidad.",
@@ -179,7 +183,7 @@ def ejecutar(input_dir: Path, output_dir: Path, *, as_of: object | None = None) 
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "informe_mtf_v05.json").write_text(json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False), encoding="utf-8")
     for name, x in loaded.items():
-        x.candles.to_csv(output_dir / f"{name}_OHLC_BID_cerradas.csv", index_label="inicio_utc")
+        x.candles.to_csv(output_dir / f"{name}_OHLC_{x.meta['lado']}_cerradas.csv", index_label="inicio_utc")
     print(json.dumps({"corte": report["as_of_utc"], "marcos": {n: {"barras": x.meta["barras_cerradas"],
                    "ultima": x.meta["ultimo_cierre_calculado_utc"],
                    "regimen": live["marcos"][n]["regimen"], "estado": live["marcos"][n]["estado"]} for n, x in loaded.items()},
