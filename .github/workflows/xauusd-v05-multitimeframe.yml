@@ -5,6 +5,8 @@ on:
     branches: [feature/v0.5-market-regime-research]
     paths:
       - 'ingesta_multitemporal_v05.py'
+      - 'rehidratar_archivo_ticks_v05.py'
+      - 'tests/test_rehidratar_archivo_ticks_v05.py'
       - 'regimen_v05.py'
       - 'tests/test_ingesta_multitemporal_v05.py'
       - 'tests/test_continuidad_mercado_v05.py'
@@ -25,34 +27,22 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
       - name: Dependencies (local research only)
         run: python -m pip install --disable-pip-version-check 'numpy>=1.24,<3' 'pandas>=2.0,<3'
       - name: Test historical ingestion, calendar and classifier
         run: python -m unittest discover -s tests -p 'test_*v05.py' -v
-      - name: Download independent timeframe BID candles from Dukascopy
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p datos_mtf
-          # The CLI returns Unix epoch milliseconds for UTC candle start.
-          # Date -to is exclusive; 2026-11-28 excludes the Saturday market closure.
-          npx --yes dukascopy-node@1.51.1 -i xauusd -from 2026-11-01 -to 2026-11-28 -t m5 -p bid -f csv -dir datos_mtf -fn XAUUSD_M5_bid -bs 5 -bp 1200 -r 2
-          npx --yes dukascopy-node@1.51.1 -i xauusd -from 2026-10-01 -to 2026-11-28 -t h1 -p bid -f csv -dir datos_mtf -fn XAUUSD_H1_bid -bs 5 -bp 1200 -r 2
-          npx --yes dukascopy-node@1.51.1 -i xauusd -from 2026-08-01 -to 2026-11-28 -t h4 -p bid -f csv -dir datos_mtf -fn XAUUSD_H4_bid -bs 5 -bp 1200 -r 2
-          npx --yes dukascopy-node@1.51.1 -i xauusd -from 2026-01-01 -to 2026-11-28 -t d1 -p bid -f csv -dir datos_mtf -fn XAUUSD_D1_bid -bs 5 -bp 1200 -r 2
+      - name: Reconstruct M5 H1 H4 BID from public 2026 weekly ticks, D1 MID snapshot
+        run: python rehidratar_archivo_ticks_v05.py --cache cache_ticks --out datos_mtf
       - name: Verify closed UTC candles and classify all four timeframes
         run: python ingesta_multitemporal_v05.py --input-dir datos_mtf --out salidas/multitemporal_v05
       - name: Save data snapshot and QA reports for audit
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: xauusd-v05-bid-mtf-snapshot
+          name: xauusd-v05-historic-mtf-tick-archive
           path: |
             datos_mtf/*.csv
+            datos_mtf/origen_archivo_ticks.json
             salidas/multitemporal_v05/**
           if-no-files-found: warn
           retention-days: 30
