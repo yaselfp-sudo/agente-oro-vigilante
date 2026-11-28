@@ -88,14 +88,26 @@ def clasificar(velas: pd.DataFrame, intervalo_minutos: int, as_of: object, regla
         return {**base, "estado": "DATOS_INSUFICIENTES", "minimo_velas": n_min, "motivo": "Histórico insuficiente"}
     # No se rellena ningún hueco ni se mezclan sesiones discontinuas.
     # Solo se analiza el último tramo consecutivo: un tramo cortado invalida la señal.
-    recientes = df.index[-min(len(df), reglas.ema_lenta + 10):]
+    # Examinar la ventana completa de indicadores: no solo las últimas 60 velas.
+    recientes = df.index[-min(len(df), n_min):]
     gaps = recientes.to_series().diff().iloc[1:]
     if intervalo_minutos == 1440:
-        # D1 OTC tiene pausas de fin de semana y festivos: no inventamos barras.
-        # Hasta 4 días calendario se consideran pausa de sesión; lapsos mayores bloquean.
+        # D1 UTC no exige presencia de cada día por pausas semanales.
         continuidad = (gaps >= pd.Timedelta(days=1)) & (gaps <= pd.Timedelta(days=4))
     else:
-        continuidad = gaps == pd.Timedelta(minutes=intervalo_minutos)
+        duracion = pd.Timedelta(minutes=intervalo_minutos)
+        pausas_semana = []
+        for anterior, posterior in zip(recientes[:-1], recientes[1:]):
+            pausa = posterior - anterior
+            # Mercado OTC: viernes/sábado a domingo/lunes es cierre semanal.
+            # No se fabrican barras planas; un hueco laborable bloquea.
+            pausas_semana.append(
+                anterior.weekday() in (4, 5) and posterior.weekday() in (6, 0)
+                and duracion < pausa <= pd.Timedelta(hours=76)
+            )
+        continuidad = (gaps == duracion) | pd.Series(
+            pausas_semana, index=gaps.index, dtype=bool
+        )
     if not bool(continuidad.all()):
         return {**base, "estado": "DATOS_DISCONTINUOS", "motivo": "Huecos en la ventana reciente"}
     close = df.close
