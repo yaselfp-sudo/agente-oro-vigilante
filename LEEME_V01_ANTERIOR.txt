@@ -1,0 +1,60 @@
+AGENTE ORO LAB v0.1 - INVESTIGACION CUANTITATIVA, NO TRADING REAL
+================================================================
+
+OBJETIVO
+Estudiar si datos del indice del dolar (DXY) ayudan a anticipar el oro.
+Compara (A) estrategia inversa simple, (B) modelo de IA LogisticRegression,
+(C) exposicion constante de referencia. Genera reporte y operaciones simuladas.
+
+AVISOS ESENCIALES
+- NO conecta con cuentas de brokers, NO envia ordenes, NO toca dinero.
+- NO es un asesor de inversion ni se ha demostrado rentable.
+- Descarga datos historicos publicos desde Yahoo Finance a traves de yfinance.
+- GC=F son FUTUROS de oro: NO son XAU/USD al contado. Datos ajustados/continuos
+  de futuros pueden contener saltos de contratos y no replican ejecucion real.
+- DX-Y.NYB (DXY) puede fallar por cambios o limites de Yahoo; si falla, el
+  programa se DETIENE sin inventar cifras. El acceso a datos gratuitos no
+  garantiza exactitud, disponibilidad ni tiempo real.
+- Las comisiones de prueba son SUPUESTOS, no cotizaciones de un broker.
+- Evaluacion diaria del historial, no intradia; el resultado NO es una
+  prediccion verificada para manana.
+
+USO FACIL EN WINDOWS
+1. Instala Python 3.10+ si no esta instalado, desde https://www.python.org/
+   Marcando 'Add python.exe to PATH'.
+2. Extrae la carpeta completa del ZIP a tu ordenador.
+3. Doble clic en INICIAR_WINDOWS.bat. La primera ejecucion requiere Internet.
+4. Abre salidas/resumen.txt y salidas/operaciones_prueba.csv.
+
+Si Yahoo falla, importa CSV del origen que tengas, con columnas:
+  ORO: Date,Open,High,Low,Close
+  DXY: Date,Close
+  BONOS (opcional): Date,Close
+El archivo debe contener suficientes dias de mercado (>= 300 dias utiles).
+Ejemplo en linea de comandos (desde la carpeta):
+  .venv\Scripts\python.exe agente_oro.py --gold-csv oro.csv --dxy-csv dolar.csv
+  .venv\Scripts\python.exe agente_oro.py --gold-csv oro.csv --dxy-csv dolar.csv --us10-csv bono.csv
+
+Interpretacion tecnica de resultados:
+- Primero 70% cronologico para entrenar, 30% para evaluar fuera de muestra.
+- Separacion de 2 sesiones entre ambos para evitar fuga de etiquetas.
+- Al cierre del dia t se observa DXY y oro; se simula operar al ABRIR t+1,
+  y cerrar/ajustar en la apertura de t+2 (rendimiento open-to-open).
+- Modelo simple lineal de aprendizaje automatico, con probabilidades y
+  umbral fijo 0.57. Reglas NO optimizadas sobre el periodo de prueba.
+- Calcula costes de friccion hipoteticos 5 puntos basicos por cambio de
+  unidad de posicion, con credito 0 y sin apalancamiento.
+- Simula operaciones de 1 dia: 1 (largo), -1 (corto), 0 (esperar).
+- Ojo: vender corto futuros/CFD tiene exigencias, margenes y riesgos reales,
+  que este laboratorio deliberadamente NO modela.
+- Comparar con rendimiento del mercado, drawdown y cantidad de cambios.
+- NUNCA pasar directamente estos resultados a trading real.
+
+SEGUIR DESARROLLANDO
+V0.2: cargar cotizaciones XAUUSD reales (bid/ask), spreads variables,
+  seguimiento walk-forward y costes validados de cuenta demo.
+V0.3: modulos de riesgo, simulacion continua en demo y solo despues
+  estudiar automatizacion. No conectar a real sin auditoria y permisos.
+
+IMPORTANTE: antes de confiar en un resultado deben estudiarse estabilidad
+fuera de muestra, ventanas historicas variadas y errores de ejecucion.

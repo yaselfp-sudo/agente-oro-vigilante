@@ -1,0 +1,60 @@
+AGENTE ORO VIGILANTE v0.4 — REVISIÓN DE LA METODOLOGÍA
+18 noviembre 2026 · Windows 11 · INVESTIGACIÓN, NO TRADING REAL
+
+QUÉ SE HA MODIFICADO
+- Nuevo motor leadlag_v04.py y ejecución estudio_v04.py; NO se reemplazó el viejo monitor v0.2.
+- Tres ventanas temporales cronológicas: train 60%, validación 20%, test 20%.
+- La relación se mide contra el MISMO retorno open -> open del horizonte investigado.
+- La decisión lee solo una vela cerrada. Se espera una vela COMPLETA extra antes de entrar.
+- Correlación inversa simultánea separada del estudio de adelanto. Se examinan ambas direcciones.
+- El test no se utiliza para seleccionar dirección, horizonte, umbral ni controles.
+- La política de trading simulado se BLOQUEA si no hay evidencia estable y beneficio neto
+  de validación. No comerciar es un resultado correcto.
+- Se evita martingala: nominal máximo 25% saldo, máximo 0,5% riesgo nominal estimado,
+  stop 0,35%, objetivo 0,70%, bloqueo diario 2% y bloqueo por drawdown 8%.
+- Una posición como máximo. Stop prioritario cuando stop y objetivo aparecen en la
+  misma vela. No hay acceso a velas futuras al tomar decisiones.
+- Capital y órdenes sólo teóricos: NO replica los tamaños mínimos de futuros ni CFD.
+
+EJECUCIÓN
+1. Descomprime TODO el ZIP a una carpeta propia (no dentro del ZIP).
+2. Asegúrate de tener Python 3.10+ instalado con PATH.
+3. Doble clic: INICIAR_ESTUDIO_V04_WINDOWS.bat.
+4. AL FINAL, abre ABRIR_ULTIMO_INFORME_V04.bat; también encontrarás:
+     salidas/ULTIMO_INFORME_v04.txt
+     salidas/ULTIMO_REPORTE_v04.html
+     salidas/estudios_v04/FECHA.../informe.json
+     salidas/estudios_v04/FECHA.../adelantos_ambas_direcciones.csv
+     salidas/estudios_v04/FECHA.../operaciones_VALIDACION_solo_diagnostico.csv
+     salidas/estudios_v04/FECHA.../operaciones_PRUEBA_paper.csv
+
+HISTÓRICOS YA DESCARGADOS EN v0.3
+Ejecuta USAR_HISTORICOS_V03_V04_WINDOWS.bat directamente.
+El BAT prepara las dependencias la primera vez y lee los CSV sin modificarlos.
+Busca en datos_historicos de v0.4 o en una carpeta v0.3 hermana.
+Si no los encuentra, copia sin modificar los dos CSV oro y dólar de la v0.3 a
+la carpeta datos_historicos de la v0.4 y vuelve a ejecutar.
+NOTA: estos datos YA FUERON VISTOS en v0.3 y son sólo diagnóstico retrospectivo.
+
+PRUEBAS
+PROBAR_V04_WINDOWS.bat: pruebas automáticas y ejemplo sintético claramente etiquetado.
+Para importar históricos propios con fechas UTC, ejecuta en una terminal:
+ .venv\Scripts\python.exe estudio_v04.py --oro-csv "C:\datos\oro.csv" --dxy-csv "C:\datos\dxy.csv" --sin-navegador
+Ambos CSV necesitan columna Date en ISO 8601 con zona horaria y Open y Close;
+el oro además necesita High y Low. Las filas deben ser velas cerradas uniformes.
+Para un escenario de datos FICTICIOS no correlacionados:
+ .venv\Scripts\python.exe estudio_v04.py --sintetico-independiente --sin-navegador
+
+AVISO METODOLÓGICO MUY IMPORTANTE
+El histórico de septiembre-noviembre de 2026 ya se usó durante la v0.3 y su auditoría.
+Si vuelves a usarlo para evaluar v0.4, sus resultados son una COMPROBACIÓN RETROSPECTIVA
+pero NO una validación nueva y verdaderamente independiente. La prueba decisiva
+requiere datos posteriores no vistos, disponibles cuando avance el mercado.
+
+No hay IA que aprenda automáticamente en este módulo: es investigación estadística
+con puertas de validación y backtest. El monitor histórico v0.2 se conserva por
+compatibilidad, pero NO hereda estos nuevos filtros; NO lo trates como agente v0.4.
+
+La comparación se basa en futuros GC=F y un instrumento DXY de Yahoo, no spot XAU/USD
+negociable; OHLC, spreads y slippage tienen limitaciones de realismo. No hay órdenes
+reales, claves de bróker, transferencias, depósitos ni automatización de operaciones.

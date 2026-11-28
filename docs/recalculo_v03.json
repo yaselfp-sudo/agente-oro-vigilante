@@ -1,0 +1,71 @@
+{
+  "n": 759,
+  "wins": 87,
+  "losses": 672,
+  "zero": 0,
+  "gross_wins": 365,
+  "gross_flat": 14,
+  "sum_net": -621.2405,
+  "sum_commission": 383.5385,
+  "sum_slippage": 191.76586436506136,
+  "sum_gross": -45.93588949737044,
+  "curves": {
+    "net": 378.7588818882222,
+    "no_commission": 695.4917836816352,
+    "no_cost": 942.2671276955947,
+    "long_no_cost": 961.666293357103,
+    "long_net": 386.6372921202113
+  },
+  "max_dd_pct": -62.13949000000001,
+  "max_errors": {
+    "pnl": 5.010700111252042e-05,
+    "commission": 4.9780649979569436e-05,
+    "balance": 0.00010000000008858478,
+    "continuity": 0.0
+  },
+  "sides": {
+    "VENTA": 381,
+    "COMPRA": 378
+  },
+  "durations": {
+    "(5.0, 10.0)": 759
+  },
+  "bad_signs": 0,
+  "below_threshold": 0,
+  "duplicates": 0,
+  "overlaps": 0,
+  "first": {
+    "senal_utc": "2026-10-29T05:50:00+00:00",
+    "entrada_utc": "2026-10-29T05:55:00+00:00",
+    "salida_utc": "2026-10-29T06:05:00+00:00",
+    "lado": "VENTA",
+    "precio_entrada_con_deslizamiento": "4037.1924",
+    "precio_salida_con_deslizamiento": "4039.3077",
+    "saldo_antes_usd": "1000.0",
+    "beneficio_neto_usd": "-1.3242",
+    "saldo_despues_usd": "998.6758",
+    "costes_comision_usd": "0.8002",
+    "dxy_variacion_senal_pct": "0.02152"
+  },
+  "last": {
+    "senal_utc": "2026-11-18T19:00:00+00:00",
+    "entrada_utc": "2026-11-18T19:05:00+00:00",
+    "salida_utc": "2026-11-18T19:15:00+00:00",
+    "lado": "VENTA",
+    "precio_entrada_con_deslizamiento": "3737.35248",
+    "precio_salida_con_deslizamiento": "3732.84652",
+    "saldo_antes_usd": "378.6051",
+    "beneficio_neto_usd": "0.1538",
+    "saldo_despues_usd": "378.7589",
+    "costes_comision_usd": "0.3027",
+    "dxy_variacion_senal_pct": "0.04819"
+  },
+  "profit_factor": 0.06349121643082868,
+  "mean_gross_bps": -0.7752859730299966,
+  "mean_net_bps": -12.774890686297608,
+  "cost_only_final": 401.9824220440062,
+  "gross_losses": 380,
+  "gross_win_pct": 48.08959156785244,
+  "cost_share_loss_pct": 92.6057403477496,
+  "note": "Precios sin deslizamiento reconstruidos invirtiendo el ajuste multiplicativo de 2 bps por lado. Fórmula inferida de los archivos, no verificada contra código o velas originales. Tolerancia de 1e-8 para retornos brutos planos debido al redondeo de precios. Escenarios mantienen ventanas y lados y recalculan saldo compuesto."
+}

@@ -1,0 +1,73 @@
+AGENTE ORO VIGILANTE v0.3 - USO LOCAL, SOLO SIMULACION
+=====================================================
+
+QUE HACE
+- Cada 60 segundos intenta descargar las ultimas velas de futuros de oro GC=F
+  (1 minuto) y del indice del dolar DX-Y.NYB o DX=F (5 minutos).
+- Usa yfinance/Yahoo como proveedor de investigacion. Los datos pueden estar
+  diferidos, incompletos o desactualizados. NO son cotizaciones ejecutables.
+- Detecta tendencias por EMA10/EMA30, RSI14, rupturas de maximo/minimo
+  previos de 20 velas y filtro de volatilidad ATR14.
+- Si config_monitor.json exige DXY, no emitira entrada si el DXY no confirma
+  o los datos no estan disponibles. Nunca inventa datos.
+- Modelo de aprendizaje automatico experimental: regresion logistica sobre
+  1 minuto, con validacion cronologica sencilla. Muestra probabilidad
+  tentativa y desempeno fuera de muestra. NO toma las decisiones de trading.
+- Publica el panel web local en http://127.0.0.1:8765/
+- Muestra candidatos de COMPRA / VENTA / ESPERAR; al siguiente minuto simula
+  en una cartera ficticia una entrada, stop y objetivo, con costes hipoteticos.
+- NO opera una cuenta real, NO coloca ordenes, NO maneja dinero.
+
+INSTALAR EN WINDOWS 11
+1. Instala Python 3.10+ desde https://www.python.org/ si es necesario.
+2. Extrae la carpeta completa a tu disco (por ejemplo Documentos).
+3. Doble clic en INICIAR_MONITOR_WINDOWS.bat.
+4. En la primera ejecucion instalara dependencias y necesitara internet.
+5. Se abrira en navegador http://127.0.0.1:8765/
+6. DEJA ABIERTA la ventana del programa para que continue vigilando.
+7. Evita la suspension automatica de Windows; apagar/hibernar/hibernar
+   suspende el monitoreo. Para detenerlo presiona Ctrl+C en la consola.
+
+ARCHIVOS
+- datos_monitor/estado_demo.json: cartera de prueba (persistente).
+- datos_monitor/eventos.csv: alertas y avisos.
+- datos_monitor/operaciones_demo.csv: historial de simulaciones.
+- config_monitor.json: intervalo, DXY obligatorio, capital demo y fricciones.
+- agente_oro.py, INICIAR_WINDOWS.bat: laboratorio historico v0.1 preservado.
+
+PARA REINICIAR LA SIMULACION (ATENCION)
+Cierra el programa y cambia el nombre a la carpeta datos_monitor/ (por
+ ejemplo a datos_monitor_antiguos/). Reinicia el monitor. Conserva la
+ carpeta anterior como registro. Esto crea otra cartera simulada en blanco.
+ Si se apaga la computadora con una operacion demo abierta, el software puede
+ marcar requiere_revision y bloquear nuevas operaciones: NO supone que la
+ posicion se cerro durante la desconexion.
+
+LIMITACIONES SERIAS
+- GC=F NO ES oro XAU/USD spot y sus precios difieren.
+- Yahoo puede no dar un feed util de DXY de 5 min; si falla, DXY bloquea
+  nuevas operaciones demo por defecto; por seguridad no adivina datos.
+- Por diseño, una vela se procesa tras cerrarse. La supuesta entrada en
+  apertura de la siguiente vela solo se registra al terminar esa vela: es
+  UNA SIMULACION con informacion retrospectiva, no una orden ejecutable.
+- Las paradas SL/TP se estiman con barras OHLC; si ambas saltan en una vela,
+  se supone primero stop para no exagerar resultados. Si hay saltos de
+  mercado los resultados pueden ser erroneos por falta de ticks reales.
+- Sin margen ni contratos de futuros ni spread variable real. El capital
+  simulado esta topado a exposicion nominal sin apalancamiento.
+- Clasificador de IA y reglas NO han demostrado ventaja estadistica,
+  tampoco se ha comprobado rentabilidad real.
+- Los graficos y alertas se actualizan mientras funcione el programa.
+- El servidor usa 127.0.0.1 y no se expone a internet.
+
+PLAN PARA VERSION MAS AVANZADA
+- Fuente legal de cotizaciones XAU/USD bid/ask en tiempo real (proveedor o
+  cuenta de demostracion), calidad de timestamps y calibracion de costes.
+- Backtest continuo sin fugas, pruebas walk-forward y tasas de falsas alarmas.
+- IA como asesor al motor con medidas de fiabilidad, nunca "alucinando" precios.
+- Ejecucion solo en demo del broker, confirmaciones y limites de perdida.
+
+NUEVO EN v0.3: ejecutar INICIAR_ESTUDIO_HISTORICO_WINDOWS.bat para medir
+las correlaciones adelantadas reales en datos históricos, si el proveedor
+las entrega. Ver LEEME_ESTUDIO_HISTORICO.txt. El monitor v0.2 sigue con
+su estrategia anterior, NO usa automáticamente el análisis nuevo.

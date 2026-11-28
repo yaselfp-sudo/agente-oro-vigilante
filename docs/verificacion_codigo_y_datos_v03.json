@@ -1,0 +1,116 @@
+{
+  "hashes_match": true,
+  "quality_equal": true,
+  "split_equal": true,
+  "selection_equal": true,
+  "backtest_equal": false,
+  "trades_exact_equal": true,
+  "correlations_max_error": 3.757671257487161e-14,
+  "backtest_differences": {
+    "umbral_dxy_abs_retorno": {
+      "recalculated": 0.000137433168498452,
+      "original": 0.00013743316849852417
+    }
+  },
+  "references": {
+    "momentum_oro": {
+      "operaciones": 753,
+      "operaciones_ganadoras": 102,
+      "tasa_acierto_pct": 13.55,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 418.06,
+      "resultado_neto_pct": -58.194,
+      "max_caida_pct": -58.211,
+      "beneficio_medio_usd": -0.7728
+    },
+    "oro_largo_en_mismas_ventanas": {
+      "operaciones": 759,
+      "operaciones_ganadoras": 90,
+      "tasa_acierto_pct": 11.86,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 386.64,
+      "resultado_neto_pct": -61.336,
+      "max_caida_pct": -61.336,
+      "beneficio_medio_usd": -0.8081
+    },
+    "sin_operar_pct": 0.0
+  },
+  "trade_errors": {
+    "precio_entrada_con_deslizamiento": 0.0,
+    "precio_salida_con_deslizamiento": 0.0,
+    "saldo_antes_usd": 0.0,
+    "beneficio_neto_usd": 0.0,
+    "saldo_despues_usd": 0.0,
+    "costes_comision_usd": 0.0,
+    "dxy_variacion_senal_pct": 0.0
+  },
+  "time_gaps": {
+    "0 days 00:05:00": 12459,
+    "0 days 01:05:00": 34,
+    "0 days 00:15:00": 26,
+    "0 days 01:30:00": 25,
+    "0 days 01:45:00": 13,
+    "2 days 01:15:00": 7,
+    "0 days 01:00:00": 4,
+    "2 days 02:15:00": 2,
+    "2 days 05:35:00": 1,
+    "0 days 00:20:00": 1,
+    "0 days 00:40:00": 1,
+    "0 days 01:40:00": 1,
+    "0 days 00:10:00": 1
+  },
+  "grid_bad_rows": 0,
+  "contemporaneous_corr": {
+    "train": -0.5002222832306993,
+    "test": -0.3098413097790873
+  },
+  "scenarios": {
+    "original": {
+      "operaciones": 759,
+      "operaciones_ganadoras": 87,
+      "tasa_acierto_pct": 11.46,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 378.76,
+      "resultado_neto_pct": -62.124,
+      "max_caida_pct": -62.139,
+      "beneficio_medio_usd": -0.8185
+    },
+    "no_commission": {
+      "operaciones": 759,
+      "operaciones_ganadoras": 244,
+      "tasa_acierto_pct": 32.15,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 695.49,
+      "resultado_neto_pct": -30.451,
+      "max_caida_pct": -30.892,
+      "beneficio_medio_usd": -0.4012
+    },
+    "no_cost": {
+      "operaciones": 759,
+      "operaciones_ganadoras": 365,
+      "tasa_acierto_pct": 48.09,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 942.27,
+      "resultado_neto_pct": -5.773,
+      "max_caida_pct": -7.774,
+      "beneficio_medio_usd": -0.0761
+    }
+  },
+  "independent_signal_count": 759,
+  "independent_signal_timestamps_equal": true,
+  "all_raw_entry_exit_prices_match": true,
+  "executable_target_corr": {
+    "train": -0.007217815290145078,
+    "test": -0.005064087027489458
+  },
+  "missing_rows_after_join": {
+    "gold": 808,
+    "dxy": 472
+  },
+  "momentum_windows": {
+    "count": 753,
+    "shared_with_dxy": 745,
+    "only_momentum": 8,
+    "only_dxy": 14
+  }
+}

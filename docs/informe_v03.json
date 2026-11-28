@@ -1,0 +1,80 @@
+{
+  "version": "0.3",
+  "tipo": "INVESTIGACION_NO_TRADING_REAL",
+  "fecha_generacion_utc": "2026-11-18T19:42:15.741466+00:00",
+  "proveedor": "Yahoo Finance: GC=F y DX-Y.NYB, periodo 59d",
+  "instrumentos": {
+    "oro": "GC=F",
+    "dolar": "DX-Y.NYB"
+  },
+  "calidad": {
+    "filas_oro": 13384,
+    "filas_dxy": 13048,
+    "filas_sincronizadas": 12576,
+    "fraccion_oro_sincronizada": 0.9396,
+    "inicio_utc": "2026-09-11T04:00:00+00:00",
+    "fin_utc": "2026-11-18T19:30:00+00:00",
+    "velas_consecutivas": 12459,
+    "minutos_vela": 5
+  },
+  "division": {
+    "entrenamiento_inicio": "2026-09-11T04:00:00+00:00",
+    "entrenamiento_fin_antes_de": "2026-10-29T05:50:00+00:00",
+    "prueba_inicio": "2026-10-29T05:50:00+00:00",
+    "prueba_fin": "2026-11-18T19:30:00+00:00",
+    "porcentaje_entrenamiento": 70,
+    "porcentaje_prueba": 30
+  },
+  "seleccion_lags_entrenamiento": {
+    "DXY->ORO": 2,
+    "ORO->DXY": 2
+  },
+  "veredicto_correlacion": "NINGUN_ADELANTO_FIABLE_DEMOSTRADO",
+  "veredicto_rentabilidad": "NO_SE_HA_DEMOSTRADO_VENTAJA_NETA_FRENTE_A_REFERENCIAS",
+  "backtest": {
+    "estado": "SIMULADO",
+    "umbral_dxy_abs_retorno": 0.00013743316849852417,
+    "reglas": "Variacion DXY en el cierre t por encima de percentil 65 del entrenamiento; compra si baja, venta si sube; entrada open(t+1), salida open(t+3)",
+    "coste_bps_por_lado": 4.0,
+    "deslizamiento_bps_por_lado": 2.0,
+    "horizonte_velas": 2,
+    "metricas": {
+      "operaciones": 759,
+      "operaciones_ganadoras": 87,
+      "tasa_acierto_pct": 11.46,
+      "capital_inicial_usd": 1000.0,
+      "capital_final_usd": 378.76,
+      "resultado_neto_pct": -62.124,
+      "max_caida_pct": -62.139,
+      "beneficio_medio_usd": -0.8185
+    },
+    "comparacion": {
+      "momentum_oro": {
+        "operaciones": 753,
+        "operaciones_ganadoras": 102,
+        "tasa_acierto_pct": 13.55,
+        "capital_inicial_usd": 1000.0,
+        "capital_final_usd": 418.06,
+        "resultado_neto_pct": -58.194,
+        "max_caida_pct": -58.211,
+        "beneficio_medio_usd": -0.7728
+      },
+      "oro_largo_en_mismas_ventanas": {
+        "operaciones": 759,
+        "operaciones_ganadoras": 90,
+        "tasa_acierto_pct": 11.86,
+        "capital_inicial_usd": 1000.0,
+        "capital_final_usd": 386.64,
+        "resultado_neto_pct": -61.336,
+        "max_caida_pct": -61.336,
+        "beneficio_medio_usd": -0.8081
+      },
+      "sin_operar_pct": 0.0
+    }
+  },
+  "aviso": "Asociacion predictiva != causalidad. GC=F es futuro, DX=F es futuro de indice, no necesariamente DXY spot; datos Yahoo limitados. Backtest no representa operaciones CFD/futuros reales. Costes supuestos, sin fondeo, margen ni tasas overnight. Resultados no garantizados.",
+  "integridad_csv_sha256": {
+    "oro_GC_F_5m_20261118_194215.csv": "b2bb847ca7d716ba843ca2bff1c0d2ea7c064753c41658a455be2bcc3723892e",
+    "dolar_DX-Y_NYB_5m_20261118_194215.csv": "e856ba0d060ca8f26e6a405b83a2be82e678a2b98534f4549e2c76d3b439b650"
+  }
+}

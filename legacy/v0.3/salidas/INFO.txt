@@ -1,0 +1,2 @@
+Esta carpeta recibira archivos solo despues de analizar datos historicos reales.
+La bateria de pruebas tecnica con series sinteticas NO demuestra rentabilidad.

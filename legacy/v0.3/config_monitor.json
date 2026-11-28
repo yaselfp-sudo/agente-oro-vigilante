@@ -1,0 +1,13 @@
+{
+  "actualizar_cada_segundos": 60,
+  "puerto_local": 8765,
+  "capital_demo_usd": 1000.0,
+  "riesgo_por_operacion_pct": 0.5,
+  "coste_por_lado_pct": 0.04,
+  "deslizamiento_por_lado_pct": 0.02,
+  "requiere_confirmacion_dxy": true,
+  "alerta_sonora_windows": true,
+  "max_antiguedad_oro_min": 10,
+  "max_antiguedad_dxy_min": 25,
+  "enfriamiento_minutos": 15
+}

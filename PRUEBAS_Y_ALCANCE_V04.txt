@@ -1,0 +1,17 @@
+REVISIÓN TÉCNICA — AGENTE ORO v0.4
+- Revisado contra el código original v0.3 y la auditoría del usuario.
+- 22 tests automáticos pasan en Python 3.11, incluidos los 12 originales
+  del motor heredado y 10 nuevos de v0.4.
+- Nuevo estudio v0.4: separación train/valid/test, retornos alineados,
+  demora de entrada, una posición, controles de riesgo, CI por día,
+  sincronización UTC exacta, referencias con las mismas ventanas.
+- Prueba de control positivo SINTÉTICO con adelanto artificial y suficiente
+  amplitud: produce señales paper, sin órdenes reales.
+- Prueba SINTÉTICA más débil: detecta anticipo, pero NO autoriza paper
+  si costes hacen la validación perdedora.
+- Prueba SINTÉTICA independiente: NO OPERAR.
+- Importación de CSV verificada sin acceso externo.
+- NO se ha ejecutado la nueva versión con histórico de Yahoo real porque
+  no estaban disponibles en este entorno los CSV originales de 5 minutos.
+- No se ha validado ningún beneficio con datos nuevos independientes.
+- El viejo monitor v0.2 se conserva, NO utiliza las reglas de v0.4.

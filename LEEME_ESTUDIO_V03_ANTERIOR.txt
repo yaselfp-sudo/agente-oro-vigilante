@@ -1,0 +1,106 @@
+AGENTE ORO VIGILANTE v0.3 - PRUEBA HISTORICA DE QUIEN SE ADELANTA
+=================================================================
+
+IMPORTANTE
+- Este proyecto es experimental y no hace trading real.
+- NO conecta un broker ni envia ordenes de compra/venta.
+- Todavia NO sabemos si DXY se adelanta al oro con datos reales.
+- La primera prueba historica real solo puede completarse cuando los
+  proveedores entreguen datos y se ejecute el script con internet.
+- Prueba sintetica significa PRECIOS INVENTADOS, nunca resultados del mercado.
+
+COMO PROBAR EL HISTORICO DE VERDAD EN WINDOWS 11
+1. Extraer completamente el ZIP en una carpeta local.
+2. Hacer doble clic en INICIAR_ESTUDIO_HISTORICO_WINDOWS.bat.
+3. En el primer inicio: Python 3.10+ y conexion a internet para instalar
+   bibliotecas; usa una carpeta local .venv que no modifica otros proyectos.
+4. El programa intenta bajar 59 dias de barras de 5 minutos de:
+   - GC=F: futuros continuos de oro, NO XAU/USD spot.
+   - DX-Y.NYB: indice del dolar. Si no entrega datos sincronizados,
+     intenta DX=F, que es el futuro del indice (otro instrumento).
+5. Si encuentra datos suficientes genera un informe y lo abre en el navegador.
+6. Si Yahoo falla, muestra ERROR y no fabrica numeros.
+
+ARCHIVOS GENERADOS
+- salidas/estudios_adelanto/FECHA/informe.txt: resumen simple.
+- salidas/estudios_adelanto/FECHA/reporte.html: panel local del analisis.
+- salidas/estudios_adelanto/FECHA/correlaciones_por_retraso.csv:
+  todas las comparaciones en ambos sentidos.
+- salidas/estudios_adelanto/FECHA/operaciones_simuladas.csv:
+  entradas y salidas simuladas para auditar.
+- salidas/estudios_adelanto/FECHA/informe.json: resultados estructurados.
+- datos_historicos/: copia de las descargas, para auditar los precios.
+
+QUE SE COMPARA
+1. La variacion del DXY en el cierre t con las variaciones del oro en
+   t+1, t+2, t+3, t+6 y t+12. Ejemplo: 5, 10, 15, 30, 60 minutos.
+2. Al reves, la variacion del oro con el DXY posterior.
+3. Correlacion de RETORNOS logaritmicos, no niveles de precios.
+4. Sin rellenar velas que faltan ni combinar jornadas separadas.
+5. Elegimos el retraso usando solo el primer 70% del historico.
+6. El 30% final permanece sin ver para evaluar correlacion y rentabilidad.
+7. Intervalos de confianza por bloques, dos mitades de prueba y tamanos
+   muestrales, para no confundir movimientos opuestos con anticipacion.
+8. Backtest: tras cierre t se simula entrada al OPEN de t+1 y cierre
+   en el OPEN de t+lag+1, sin solapamientos, con 4 puntos basicos de
+   comision por lado y 2 puntos basicos de deslizamiento por lado.
+   Son COSTES SUPUESTOS, no costes de broker verificados.
+9. Comparadores: seguir momentum del oro, comprar oro en las mismas
+   ventanas y no operar. Sin apalancamiento y saldo demo de 1000 USD.
+10. No hay stop-loss intradía en este estudio; salidas por plazo fijo.
+    No modela margen, swap, spreads variables ni roll de futuros.
+
+CUANDO HAY POCO HISTORICO
+Los datos gratuitos de Yahoo tienen limites: 1m suele ~7 dias,
+5m/15m suelen ~60 dias; esto NO permite investigar anos de movimientos
+por minutos. Para historicos mas largos y con datos disponibles, usa:
+
+  .venv\Scripts\python.exe estudio_adelanto.py --intervalo 15m
+  .venv\Scripts\python.exe estudio_adelanto.py --intervalo 60m
+
+En 60m los retrasos pasan a ser HORAS, no minutos; NO extrapolar las
+conclusiones de 60m a operaciones de 5 minutos.
+
+IMPORTAR DATOS DE OTRA FUENTE (SIN INTERNET)
+Los 2 archivos deben usar barras con el MISMO intervalo y timestamp
+correspondiente al INICIO de cada vela. SIEMPRE timestamps con zona UTC:
+
+  gold.csv: Date,Open,High,Low,Close
+  dxy.csv:  Date,Close
+
+Ejemplo de fecha: 2026-11-16T11:00:00Z
+Los datos OHLC deben estar completos y con precios positivos.
+
+  .venv\Scripts\python.exe estudio_adelanto.py --oro-csv gold.csv --dxy-csv dxy.csv --intervalo 5m
+
+No hay transformacion automatica de zona horaria, ni resampleo,
+ni mezclas de proveedores. La persona debe verificar sincronizacion.
+
+SOLO PARA PROBAR QUE EL PROGRAMA FUNCIONA, SIN MERCADO REAL
+PROBAR_ESTUDIO_SINTETICO_WINDOWS.bat crea cotizaciones FICTICIAS.
+En la prueba, el DXY ficticio fue programado para anticipar al oro
+ficticio: un resultado positivo del test NO demuestra nada del DXY real.
+
+MONITOR Y ESTUDIO
+- INICIAR_MONITOR_WINDOWS.bat sigue funcionando como en v0.2.
+- El panel del monitor agrega un enlace al ultimo informe historico.
+- El monitor NO usa automaticamente el resultado del estudio para crear
+  senales, porque no hay ventaja validada y podria ser peligroso.
+- El laboratorio historico v0.1 sigue disponible en INICIAR_WINDOWS.bat.
+
+RIESGOS Y LIMITACIONES
+- Correlacion adelantada no implica que el dolar cause un movimiento.
+- Cambios de horario, noticias, proveedor y sesiones alteran los datos.
+- GC=F puede incluir saltos o cambios por renovacion de contratos.
+- No sirve para operar futuros realmente con un capital de 1000 USD,
+  la exposicion ficticia es fraccionaria y no ejecutable como contrato.
+- Son resultados historicos, no pronosticos ni recomendaciones.
+- Evitar dinero real hasta validar costes, proveedor, retrasos y
+  resultados DEMO sostenidos en periodos posteriores.
+
+CODIGO Y PRUEBAS
+- estudio_adelanto.py: descargas, CSV e informes.
+- leadlag_core.py: sincronizacion, lag de ambos sentidos y backtest.
+- tests/test_leadlag.py: seis pruebas nuevas. La bateria conserva tests
+  del monitor v0.2. Ejecutar:
+  .venv\Scripts\python.exe -m unittest discover -s tests -v

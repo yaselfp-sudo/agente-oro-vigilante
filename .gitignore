@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+salidas/estudios_v04/
+salidas/estudios_adelanto/
+datos_historicos/
+.credential*
+*.key

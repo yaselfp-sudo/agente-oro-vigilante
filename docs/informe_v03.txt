@@ -1,0 +1,37 @@
+AGENTE ORO — ESTUDIO HISTÓRICO DE ADELANTO v0.3
+INVESTIGACIÓN EXPERIMENTAL. NO ÓRDENES REALES. NO GARANTÍA DE INGRESOS.
+
+FUENTE: Yahoo Finance: GC=F y DX-Y.NYB, periodo 59d
+ORO: GC=F
+DÓLAR: DX-Y.NYB
+PERIODO: 2026-09-11T04:00:00+00:00 a 2026-11-18T19:30:00+00:00
+VELAS COMPARTIDAS: 12576
+DATOS TEST INICIAN: 2026-10-29T05:50:00+00:00
+
+VEREDICTO ESTADÍSTICO: NINGUN_ADELANTO_FIABLE_DEMOSTRADO
+VEREDICTO DE TRADING: NO_SE_HA_DEMOSTRADO_VENTAJA_NETA_FRENTE_A_REFERENCIAS
+RETRASOS ELEGIDOS SOLO EN ENTRENAMIENTO: {'DXY->ORO': 2, 'ORO->DXY': 2}
+
+DXY->ORO     5min | train=0.0162 n=8685 | test=-0.0057 n=3719 | IC95=-0.0472..0.0418
+ORO->DXY     5min | train=0.0138 n=8685 | test=0.0134 n=3719 | IC95=-0.0285..0.0492
+DXY->ORO    10min | train=-0.0258 n=8648 | test=-0.0026 n=3701 | IC95=-0.0330..0.0290
+ORO->DXY    10min | train=-0.0088 n=8648 | test=-0.0127 n=3701 | IC95=-0.0510..0.0249
+DXY->ORO    15min | train=0.0221 n=8611 | test=-0.0210 n=3683 | IC95=-0.0563..0.0139
+ORO->DXY    15min | train=0.0052 n=8611 | test=-0.0252 n=3683 | IC95=-0.0648..0.0094
+DXY->ORO    30min | train=-0.0170 n=8500 | test=0.0282 n=3629 | IC95=-0.0102..0.0691
+ORO->DXY    30min | train=0.0118 n=8500 | test=-0.0005 n=3629 | IC95=-0.0466..0.0396
+DXY->ORO    60min | train=0.0035 n=8278 | test=0.0008 n=3521 | IC95=-0.0358..0.0349
+ORO->DXY    60min | train=0.0150 n=8278 | test=0.0020 n=3521 | IC95=-0.0410..0.0377
+
+SIMULACIÓN EN 30% FINAL FUERA DE MUESTRA, COSTES HIPOTÉTICOS:
+Operaciones: 759
+Acierto: 11.46%
+Resultado neto: -62.124%
+Capital de prueba: 1000.0 -> 378.76 USD
+Mayor caída de saldo entre operaciones: -62.139%
+Referencia momentum oro: -58.194%
+Referencia largo oro (mismos momentos de activación): -61.336%
+
+Asociacion predictiva != causalidad. GC=F es futuro, DX=F es futuro de indice, no necesariamente DXY spot; datos Yahoo limitados. Backtest no representa operaciones CFD/futuros reales. Costes supuestos, sin fondeo, margen ni tasas overnight. Resultados no garantizados.
+
+ARCHIVOS: informe.json, correlaciones_por_retraso.csv, operaciones_simuladas.csv, reporte.html

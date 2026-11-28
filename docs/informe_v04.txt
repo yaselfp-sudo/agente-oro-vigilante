@@ -1,0 +1,45 @@
+AGENTE ORO VIGILANTE v0.4 — ESTUDIO CORREGIDO ORO/DXY
+NO ENVÍA ÓRDENES. NO HAY TRADING REAL NI RENTABILIDAD DEMOSTRADA.
+
+ESTADO OPERATIVO: NO_OPERAR
+ORIGEN: CSV proporcionados por el usuario, no contrastados con bróker/proveedor
+ORO: CSV_ORO | DXY: CSV_DXY
+PERIODO: 2026-09-11T04:00:00+00:00 a 2026-11-18T19:30:00+00:00
+VELAS SINCRONIZADAS: 12576
+INICIO TEST: 2026-11-05T03:45:00+00:00
+DATOS PREVIAMENTE INSPECCIONADOS: True
+
+Estos históricos SE SOLAPAN con el período examinado en v0.3; la prueba es retrospectiva y NO constituye una nueva validación independiente.
+
+CAMBIO TÉCNICO: Correlación entre retorno de CIERRE de causa en t y retorno de APERTURA desde entrada retrasada hasta salida: open(t+1+demora) -> open(t+1+demora+horizonte).
+ENTRADA RETRASADA: 5 min después de conocerse el cierre (más tiempo hasta la apertura siguiente).
+HORIZONTES SELECCIONADOS SOLO CON ENTRENAMIENTO: {'DXY->ORO': None, 'ORO->DXY': None}
+CORRELACIÓN SIMULTÁNEA (NO PREDICTIVA): {'train': {'n': 7474, 'r': -0.5228232329552823}, 'valid': {'n': 2492, 'r': -0.2990945536076173}, 'test': {'n': 2493, 'r': -0.3352091621616682}}
+
+CORRELACIÓN DE RETORNOS FUTUROS EJECUTABLES:
+DXY->ORO  5min | TRAIN -0.0317 | VALID -0.0016 IC -0.0463..0.0621 | TEST 0.0136
+ORO->DXY  5min | TRAIN -0.0080 | VALID 0.0112 IC -0.0305..0.0562 | TEST -0.0389
+DXY->ORO 10min | TRAIN -0.0135 | VALID 0.0068 IC -0.0432..0.0727 | TEST -0.0053
+ORO->DXY 10min | TRAIN -0.0010 | VALID 0.0000 IC -0.0304..0.0356 | TEST -0.0549
+DXY->ORO 15min | TRAIN -0.0131 | VALID -0.0023 IC -0.0604..0.0641 | TEST -0.0013
+ORO->DXY 15min | TRAIN -0.0033 | VALID 0.0129 IC -0.0189..0.0516 | TEST -0.0467
+DXY->ORO 30min | TRAIN -0.0035 | VALID 0.0001 IC -0.0202..0.0251 | TEST 0.0071
+ORO->DXY 30min | TRAIN 0.0030 | VALID 0.0102 IC -0.0406..0.0586 | TEST -0.0257
+DXY->ORO 60min | TRAIN 0.0013 | VALID 0.0178 IC -0.0298..0.0577 | TEST 0.0129
+ORO->DXY 60min | TRAIN -0.0001 | VALID -0.0018 IC -0.0443..0.0488 | TEST 0.0165
+
+CONTROLES PARA ACTIVAR PAPER:
+BLOQUEADO:
+  - Entrenamiento: no hay relación inversa suficiente para seleccionar horizonte
+
+VALIDACION (PARA ELEGIR SI SE OPERA)
+Sin simulación: no se superaron puertas previas
+
+TEST (SOLO SI VALIDACIÓN PERMITIÓ PAPER)
+Sin simulación: no se superaron puertas previas
+
+RIESGO: sin martingala; una posición; nominal máximo 25% del saldo; stop/take con OHLC; stop prioritario si ambos niveles se tocan; bloqueo diario y por caída máxima.
+
+AVISO: el backtest usa unidades fraccionarias teóricas y NO simula un contrato de futuros/CFD ejecutable.
+
+ARCHIVOS: informe.txt, reporte.html, informe.json, adelantos_ambas_direcciones.csv, operaciones_VALIDACION_solo_diagnostico.csv, operaciones_PRUEBA_paper.csv
