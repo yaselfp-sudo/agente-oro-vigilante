@@ -10,3 +10,7 @@ salidas/estudios_adelanto/
 datos_historicos/
 .credential*
 *.key
+work/
+cache_ticks/
+datos_mtf/
+salidas/retrospectiva_v05/

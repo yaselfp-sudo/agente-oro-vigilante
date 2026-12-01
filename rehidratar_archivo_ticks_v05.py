@@ -1,7 +1,7 @@
 """Build UTC XAUUSD OHLC research candles from PUBLIC weekly tick gzip snapshots.
 
 Origin: Touhid-HZ/xauusd-tick-data-2026, which attributes ticks to Dukascopy.
-The feed origin is NOT independently certified. Network access only when --fetch.
+The feed origin is NOT independently certified. CLI downloads a pinned snapshot.
 No broker integrations, positions, signals or future-price imputation.
 """
 from __future__ import annotations
@@ -16,7 +16,8 @@ from urllib.request import Request, urlopen
 import numpy as np
 import pandas as pd
 
-ORIGIN = "https://raw.githubusercontent.com/Touhid-HZ/xauusd-tick-data-2026/main"
+SOURCE_COMMIT = "019f74d942545196adab8e481338fde7c4df67c4"
+ORIGIN = f"https://raw.githubusercontent.com/Touhid-HZ/xauusd-tick-data-2026/{SOURCE_COMMIT}"
 WEEKS = list(range(40, 48))  # Oct 1 to Nov 22, 2026; DO NOT claim Nov 27 coverage.
 
 
@@ -89,7 +90,7 @@ def write_dukascopy_format(df: pd.DataFrame, path: Path) -> None:
     if tmp.empty: raise ValueError('No OHLC data')
     tmp.insert(0,'timestamp',(tmp.index.asi8//1_000_000).astype('int64'))
     path.parent.mkdir(parents=True,exist_ok=True)
-    tmp.to_csv(path,index=False,float_format='%.6f')
+    tmp.to_csv(path,index=False,float_format='%.6f',lineterminator='\n')
 
 
 def build(source: Path, out: Path) -> dict:
