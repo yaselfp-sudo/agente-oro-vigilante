@@ -1,18 +1,30 @@
-[
-  {
-    "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/18/12h_ticks.bi5",
-    "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-    "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/23/12h_ticks.bi5",
-    "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-    "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/27/12h_ticks.bi5",
-    "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-    "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/30/12h_ticks.bi5",
-    "error": "HTTP Error 429: Too Many Requests"
-  }
-]
+{
+  "checked_on": "2026-12-01",
+  "primary_probes": [
+    {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/18/12h_ticks.bi5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/23/12h_ticks.bi5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/27/12h_ticks.bi5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2026/10/30/12h_ticks.bi5",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "historical_snapshot_commit": "019f74d942545196adab8e481338fde7c4df67c4",
+  "historical_last_tick_utc": "2026-11-22T23:59:59.140Z",
+  "latest_observed_upstream_commit": "937ec616fd64d0efc8e03ac98262929ac3f487c5",
+  "latest_manifest_last_tick_utc": "2026-11-11T23:59:59.374Z",
+  "coverage_regression_cause": "UNKNOWN",
+  "primary_recent_data_verified": false,
+  "official_export_documentation": "https://wiki.dukascopy.com/en/development/data-export/",
+  "official_export_requirements": "AWS credentials and requester-pays; not activated",
+  "policy": "NO_OPERAR"
+}
