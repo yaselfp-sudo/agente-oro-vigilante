@@ -1,0 +1,48 @@
+name: XAUUSD v0.5 M5 H1 H4 D1 research (no trading)
+
+on:
+  push:
+    branches: [feature/v0.5-market-regime-research]
+    paths:
+      - 'ingesta_multitemporal_v05.py'
+      - 'rehidratar_archivo_ticks_v05.py'
+      - 'tests/test_rehidratar_archivo_ticks_v05.py'
+      - 'regimen_v05.py'
+      - 'tests/test_ingesta_multitemporal_v05.py'
+      - 'tests/test_continuidad_mercado_v05.py'
+      - '.github/workflows/xauusd-v05-multitimeframe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  load-historical-xauusd:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Dependencies (local research only)
+        run: python -m pip install --disable-pip-version-check 'numpy>=1.24,<3' 'pandas>=2.0,<3'
+      - name: Test historical ingestion, calendar and classifier
+        run: python -m unittest discover -s tests -p 'test_*v05.py' -v
+      - name: Reconstruct M5 H1 H4 BID from public 2026 weekly ticks, D1 MID snapshot
+        run: python rehidratar_archivo_ticks_v05.py --cache cache_ticks --out datos_mtf
+      - name: Verify closed UTC candles and classify all four timeframes
+        run: python ingesta_multitemporal_v05.py --input-dir datos_mtf --out salidas/multitemporal_v05
+      - name: Save data snapshot and QA reports for audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xauusd-v05-historic-mtf-tick-archive
+          path: |
+            datos_mtf/*.csv
+            datos_mtf/origen_archivo_ticks.json
+            salidas/multitemporal_v05/**
+          if-no-files-found: warn
+          retention-days: 30

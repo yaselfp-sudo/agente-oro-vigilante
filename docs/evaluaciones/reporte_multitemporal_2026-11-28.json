@@ -1,0 +1,338 @@
+{
+  "version": "v0.5-multitemporal-investigacion",
+  "as_of_utc": "2026-11-28T18:17:58.334973+00:00",
+  "fuente": "Touhid-HZ/xauusd-tick-data-2026 (public GitHub tick archive; claims Dukascopy origin, not independently verified)",
+  "tipo": "XAUUSD OTC histórico: M5/H1/H4 BID derivado de ticks; D1 MID archivo público; no GC=F ni ejecución real",
+  "autorizacion_real": false,
+  "autorizacion_paper": false,
+  "operaciones_ejecutadas": 0,
+  "rentabilidad_validada": false,
+  "marcos_sin_datos": [],
+  "archivos": {
+    "M5": {
+      "marco": "M5",
+      "nombre": "XAUUSD_M5_bid.csv",
+      "sha256_csv": "f0230558a98f55fbccae3ba681a3699a60a5c280e70341d37a5212446e6b2019",
+      "lado": "BID",
+      "moneda": "USD por onza troy",
+      "intervalo_minutos": 5,
+      "barras_descargadas": 10200,
+      "barras_cerradas": 10200,
+      "barras_incompletas_descartadas": 0,
+      "inicio_utc": "2026-10-01 00:00:00+00:00",
+      "ultima_apertura_utc": "2026-11-22 23:55:00+00:00",
+      "ultimo_cierre_calculado_utc": "2026-11-23 00:00:00+00:00",
+      "gaps_no_contiguos": 37,
+      "gaps_mayores_4_dias": 0,
+      "datos_inventados": false
+    },
+    "H1": {
+      "marco": "H1",
+      "nombre": "XAUUSD_H1_bid.csv",
+      "sha256_csv": "f0f40c8b922552bab8dfe159c1db0feb3d06023866a3dc3929e64345a0a397e9",
+      "lado": "BID",
+      "moneda": "USD por onza troy",
+      "intervalo_minutos": 60,
+      "barras_descargadas": 850,
+      "barras_cerradas": 850,
+      "barras_incompletas_descartadas": 0,
+      "inicio_utc": "2026-10-01 00:00:00+00:00",
+      "ultima_apertura_utc": "2026-11-22 23:00:00+00:00",
+      "ultimo_cierre_calculado_utc": "2026-11-23 00:00:00+00:00",
+      "gaps_no_contiguos": 37,
+      "gaps_mayores_4_dias": 0,
+      "datos_inventados": false
+    },
+    "H4": {
+      "marco": "H4",
+      "nombre": "XAUUSD_H4_bid.csv",
+      "sha256_csv": "04fcacb103f76783292d0febad3493088554e0da12ede338b2286ad95f9e8c3a",
+      "lado": "BID",
+      "moneda": "USD por onza troy",
+      "intervalo_minutos": 240,
+      "barras_descargadas": 230,
+      "barras_cerradas": 230,
+      "barras_incompletas_descartadas": 0,
+      "inicio_utc": "2026-10-01 00:00:00+00:00",
+      "ultima_apertura_utc": "2026-11-22 20:00:00+00:00",
+      "ultimo_cierre_calculado_utc": "2026-11-23 00:00:00+00:00",
+      "gaps_no_contiguos": 8,
+      "gaps_mayores_4_dias": 0,
+      "datos_inventados": false
+    },
+    "D1": {
+      "marco": "D1",
+      "nombre": "XAUUSD_D1_mid.csv",
+      "sha256_csv": "7fac3f145de920c149b76ffc3e2a7fdeb22f8b59a77fcd44cfbfaf4a5d1ae9b4",
+      "lado": "MID",
+      "moneda": "USD por onza troy",
+      "intervalo_minutos": 1440,
+      "barras_descargadas": 278,
+      "barras_cerradas": 278,
+      "barras_incompletas_descartadas": 0,
+      "inicio_utc": "2026-01-01 00:00:00+00:00",
+      "ultima_apertura_utc": "2026-11-22 00:00:00+00:00",
+      "ultimo_cierre_calculado_utc": "2026-11-23 00:00:00+00:00",
+      "gaps_no_contiguos": 47,
+      "gaps_mayores_4_dias": 0,
+      "datos_inventados": false
+    }
+  },
+  "ultima_vela_por_marco": {
+    "M5": "2026-11-23 00:00:00+00:00",
+    "H1": "2026-11-23 00:00:00+00:00",
+    "H4": "2026-11-23 00:00:00+00:00",
+    "D1": "2026-11-23 00:00:00+00:00"
+  },
+  "clasificacion_al_corte": {
+    "version": "v0.5-laboratorio",
+    "operaciones_reales": false,
+    "autorizacion_paper": false,
+    "marcos": {
+      "M5": {
+        "regimen": "SIN_CLASIFICAR",
+        "ruptura": "NINGUNA",
+        "permiso_operar": false,
+        "tipo": "DIAGNOSTICO_NO_PREDICTIVO",
+        "as_of_utc": "2026-11-28T18:17:58.334973+00:00",
+        "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+        "antiguedad_min": 8297.972,
+        "n_velas": 10200,
+        "estado": "DATOS_ANTIGUOS",
+        "motivo": "Última vela demasiado antigua"
+      },
+      "H1": {
+        "regimen": "SIN_CLASIFICAR",
+        "ruptura": "NINGUNA",
+        "permiso_operar": false,
+        "tipo": "DIAGNOSTICO_NO_PREDICTIVO",
+        "as_of_utc": "2026-11-28T18:17:58.334973+00:00",
+        "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+        "antiguedad_min": 8297.972,
+        "n_velas": 850,
+        "estado": "DATOS_ANTIGUOS",
+        "motivo": "Última vela demasiado antigua"
+      },
+      "H4": {
+        "regimen": "SIN_CLASIFICAR",
+        "ruptura": "NINGUNA",
+        "permiso_operar": false,
+        "tipo": "DIAGNOSTICO_NO_PREDICTIVO",
+        "as_of_utc": "2026-11-28T18:17:58.334973+00:00",
+        "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+        "antiguedad_min": 8297.972,
+        "n_velas": 230,
+        "estado": "DATOS_ANTIGUOS",
+        "motivo": "Última vela demasiado antigua"
+      },
+      "D1": {
+        "regimen": "SIN_CLASIFICAR",
+        "ruptura": "NINGUNA",
+        "permiso_operar": false,
+        "tipo": "DIAGNOSTICO_NO_PREDICTIVO",
+        "as_of_utc": "2026-11-28T18:17:58.334973+00:00",
+        "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+        "antiguedad_min": 8297.972,
+        "n_velas": 278,
+        "estado": "DATOS_ANTIGUOS",
+        "motivo": "Última vela demasiado antigua"
+      }
+    },
+    "aviso": "Los regímenes son descriptivos; no hay reglas de entrada rentables validadas"
+  },
+  "coherencia_intertemporal": {
+    "estado": "EVALUADO",
+    "resultado": {
+      "H1": {
+        "estado": "OK",
+        "comparadas": 850,
+        "barras_diferentes": 0,
+        "max_diferencia_usd": 0.0,
+        "tolerancia_usd": 0.05
+      },
+      "H4": {
+        "estado": "OK",
+        "comparadas": 185,
+        "barras_diferentes": 0,
+        "max_diferencia_usd": 0.0,
+        "tolerancia_usd": 0.05
+      }
+    },
+    "independencia": false,
+    "nota": "H1/H4 agregados del mismo M5, chequeo aritmético y no fuente independiente"
+  },
+  "muestras_historicas": [
+    {
+      "fecha_utc": "2026-11-09",
+      "corte_utc": "2026-11-09T23:59:59+00:00",
+      "marcos": {
+        "M5": {
+          "regimen": "INDEFINIDO",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-09T23:55:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 4138.869
+        },
+        "H1": {
+          "regimen": "TENDENCIA_ALCISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-09T22:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 4140.067
+        },
+        "H4": {
+          "regimen": "TENDENCIA_ALCISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-09T20:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 4136.147
+        },
+        "D1": {
+          "regimen": "INDEFINIDO",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-09T00:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 4055.734
+        }
+      }
+    },
+    {
+      "fecha_utc": "2026-11-13",
+      "corte_utc": "2026-11-13T23:59:59+00:00",
+      "marcos": {
+        "M5": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-13T22:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        },
+        "H1": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-13T22:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3883.245
+        },
+        "H4": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-13T20:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3874.754
+        },
+        "D1": {
+          "regimen": "INDEFINIDO",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-13T00:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3880.68
+        }
+      }
+    },
+    {
+      "fecha_utc": "2026-11-18",
+      "corte_utc": "2026-11-18T23:59:59+00:00",
+      "marcos": {
+        "M5": {
+          "regimen": "INDEFINIDO",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-18T23:55:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3740.193
+        },
+        "H1": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-18T22:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3725.305
+        },
+        "H4": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "BAJISTA",
+          "ultima_vela_cerrada_utc": "2026-11-18T20:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3722.245
+        },
+        "D1": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-18T00:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3848.341
+        }
+      }
+    },
+    {
+      "fecha_utc": "2026-11-20",
+      "corte_utc": "2026-11-20T23:59:59+00:00",
+      "marcos": {
+        "M5": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-20T22:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        },
+        "H1": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-20T22:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3537.735
+        },
+        "H4": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-20T20:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3524.045
+        },
+        "D1": {
+          "regimen": "TENDENCIA_BAJISTA",
+          "ruptura": "BAJISTA",
+          "ultima_vela_cerrada_utc": "2026-11-20T00:00:00+00:00",
+          "estado": "OK",
+          "precio_cierre": 3607.467
+        }
+      }
+    },
+    {
+      "fecha_utc": "2026-11-27",
+      "corte_utc": "2026-11-27T23:59:59+00:00",
+      "marcos": {
+        "M5": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        },
+        "H1": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        },
+        "H4": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        },
+        "D1": {
+          "regimen": "SIN_CLASIFICAR",
+          "ruptura": "NINGUNA",
+          "ultima_vela_cerrada_utc": "2026-11-23T00:00:00+00:00",
+          "estado": "DATOS_ANTIGUOS"
+        }
+      }
+    }
+  ],
+  "advertencias": [
+    "Los datos se atribuyen a Dukascopy mediante repositorio público, no contrastados con el banco ni bróker.",
+    "D1 MID no es el mismo lado de cotización que M5/H1/H4 BID.",
+    "Bid OHLC no son precios de ejecución short/long: falta ask, spread, comisiones y financiación.",
+    "El mercado cierra el fin de semana: la antigüedad a sábado no es una señal actual.",
+    "No se han escogido ni validado reglas de entrada/salida o un backtest de rentabilidad.",
+    "El episodio de noviembre ya fue inspeccionado; no es un test fuera de muestra."
+  ]
+}

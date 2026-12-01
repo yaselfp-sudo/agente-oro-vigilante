@@ -1,0 +1,53 @@
+{
+  "version": "v0.5-D1-historico",
+  "instrumento": "XAUUSD spot OTC aproximado (mid), no COMEX GC=F ni CFD ejecutable",
+  "origen_tercero": "https://github.com/Touhid-HZ/xauusd-tick-data-2026/blob/main/data/daily/XAUUSD_2026_daily_ohlcv.csv",
+  "procedencia_declarada": "Github dataset atribuye datos a Dukascopy; sin autenticar contra fuente original",
+  "sha256_original_csv": "76736c323c0d368ce3be29c4d9afb36ea836c496d91b57bcad24c4f6c054bbe7",
+  "momento_analisis_utc": "2026-11-28T17:49:49.058257+00:00",
+  "fechas": {
+    "primera": "2026-01-01",
+    "ultima": "2026-11-22",
+    "n": 278
+  },
+  "sesiones_domingo": 47,
+  "saltos_mayores_4_dias": 0,
+  "minimo_velas_para_clasificar": 99,
+  "distribucion_regimenes_historica": {
+    "SIN_CLASIFICAR": 98,
+    "INDEFINIDO": 84,
+    "TENDENCIA_BAJISTA": 80,
+    "TENDENCIA_ALCISTA": 13,
+    "LATERAL": 3
+  },
+  "distribucion_estados_historica": {
+    "DATOS_INSUFICIENTES": 98,
+    "OK": 180
+  },
+  "ultima_sesion_estudiada": {
+    "fecha_sesion_utc": "2026-11-22",
+    "cierre": 3584.503,
+    "estado": "OK",
+    "regimen": "TENDENCIA_BAJISTA",
+    "ruptura": "NINGUNA",
+    "permiso_operar": false,
+    "ema20": 3857.734825,
+    "ema50": 4008.954628,
+    "atr14": 84.892077
+  },
+  "estado_segun_reloj_actual": "DATOS_ANTIGUOS",
+  "regimen_segun_reloj_actual": "SIN_CLASIFICAR",
+  "autorizacion_paper": false,
+  "autorizacion_real": false,
+  "rentabilidad_medida": false,
+  "muestra_previamente_inspeccionada": true,
+  "advertencias": [
+    "Los precios del proveedor externo no están verificados contra bróker/licencia.",
+    "D1 usa días UTC con algunos domingos de sesión parcial: no asumir duración uniforme.",
+    "El periodo 2026 ya fue inspeccionado; no es test independiente para estrategias futuras.",
+    "Una etiqueta TENDENCIA_BAJISTA o ruptura no equivale a oportunidad rentable.",
+    "Solo descriptivo: ningún dato de futuros se utiliza para decidir operaciones."
+  ],
+  "nota_sha256_original_csv": "Hash del CSV local OHLC reconstruido exactamente desde la fuente externa para permitir ejecución offline; no es el SHA del archivo externo de 9 columnas.",
+  "tipo_ensayo": "Reproducción histórica descriptiva, retrospectiva, sin señales ejecutables ni rendimiento"
+}
