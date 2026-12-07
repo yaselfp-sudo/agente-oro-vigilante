@@ -1,0 +1,575 @@
+{
+  "state": "NO_OPERAR",
+  "type": "reconstructed_M1_pilot",
+  "period": [
+    "2026-10-05",
+    "2026-10-30"
+  ],
+  "engine_commit": "4a02493d37be2b28f50848c50916629f01c7a966",
+  "source": "parshant65-lang/Gold-XAUUSD-1m-2020-2025-Historical-Data",
+  "uniqueDays": 21,
+  "uniqueBars": 28315,
+  "invalidDays": 0,
+  "audit": {
+    "2026-10-02": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "29e69c7a4ad364795a4840da6b542e201a96697c",
+      "first": "2026-10-02T00:00:00.000Z",
+      "last": "2026-10-02T20:59:00.000Z"
+    },
+    "2026-10-05": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "b909910e647194bb977cae9f1bbe276b8b05c174",
+      "first": "2026-10-05T00:00:00.000Z",
+      "last": "2026-10-05T23:59:00.000Z"
+    },
+    "2026-10-06": {
+      "status": "ok",
+      "rows": 1375,
+      "sha": "9076069bc750cf7910b56f6514ec37213e604152",
+      "first": "2026-10-06T00:00:00.000Z",
+      "last": "2026-10-06T23:59:00.000Z"
+    },
+    "2026-10-07": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "b8379d5d4789dd01e871206d9babef2be9054601",
+      "first": "2026-10-07T00:00:00.000Z",
+      "last": "2026-10-07T23:59:00.000Z"
+    },
+    "2026-10-08": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "3cb296c604c23805339a4d7f2814bec3cb871830",
+      "first": "2026-10-08T00:00:00.000Z",
+      "last": "2026-10-08T23:59:00.000Z"
+    },
+    "2026-10-09": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "9022ff67f80a453d8eff3f6c572aeee84226d676",
+      "first": "2026-10-09T00:00:00.000Z",
+      "last": "2026-10-09T20:59:00.000Z"
+    },
+    "2026-10-12": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "a73b052f78ffe72e8a65a424f1d49b10656e457a",
+      "first": "2026-10-12T00:00:00.000Z",
+      "last": "2026-10-12T23:59:00.000Z"
+    },
+    "2026-10-13": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "2a9d4a7ccbd941f5d6dd74b8d28b2fc624b62acc",
+      "first": "2026-10-13T00:00:00.000Z",
+      "last": "2026-10-13T23:59:00.000Z"
+    },
+    "2026-10-14": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "1fbc0b20150f3c0164c31e778c35551db9ed1ecf",
+      "first": "2026-10-14T00:00:00.000Z",
+      "last": "2026-10-14T23:59:00.000Z"
+    },
+    "2026-10-15": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "ccb649a0fed50c01863776cf3104875f598cffcd",
+      "first": "2026-10-15T00:00:00.000Z",
+      "last": "2026-10-15T23:59:00.000Z"
+    },
+    "2026-10-16": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "79213e9abb629f99d2d47adb002de91b495831f1",
+      "first": "2026-10-16T00:00:00.000Z",
+      "last": "2026-10-16T20:59:00.000Z"
+    },
+    "2026-10-19": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "2c330a42331fb41c4bd3dd2d7096a5226179b5ce",
+      "first": "2026-10-19T00:00:00.000Z",
+      "last": "2026-10-19T23:59:00.000Z"
+    },
+    "2026-10-20": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "707770f6998dd96842cc0bdc8dcf7a5314c2fe47",
+      "first": "2026-10-20T00:00:00.000Z",
+      "last": "2026-10-20T23:59:00.000Z"
+    },
+    "2026-10-21": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "d1ee768833be24829ce960fdf6b298151857e82a",
+      "first": "2026-10-21T00:00:00.000Z",
+      "last": "2026-10-21T23:59:00.000Z"
+    },
+    "2026-10-22": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "91d089775e3d1afb504792c88519ebc8a81740f4",
+      "first": "2026-10-22T00:00:00.000Z",
+      "last": "2026-10-22T23:59:00.000Z"
+    },
+    "2026-10-23": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "77b80aa198802314b74d93e8b110c179dbe7c5c4",
+      "first": "2026-10-23T00:00:00.000Z",
+      "last": "2026-10-23T20:59:00.000Z"
+    },
+    "2026-10-26": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "22ab055c71f4f4cfe78c88bbf0803e62f7467749",
+      "first": "2026-10-26T00:00:00.000Z",
+      "last": "2026-10-26T23:59:00.000Z"
+    },
+    "2026-10-27": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "e19650804d2211de84d2406a38cccda6d8dcfce9",
+      "first": "2026-10-27T00:00:00.000Z",
+      "last": "2026-10-27T23:59:00.000Z"
+    },
+    "2026-10-28": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "42b22efdf3ac0134e79c6ae1ff137bd8cbefb633",
+      "first": "2026-10-28T00:00:00.000Z",
+      "last": "2026-10-28T23:59:00.000Z"
+    },
+    "2026-10-29": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "9ba0746740e70f2a67227514f3521a8fe2d226fa",
+      "first": "2026-10-29T00:00:00.000Z",
+      "last": "2026-10-29T23:59:00.000Z"
+    },
+    "2026-10-30": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "b8750b377cf7f28bfb528719d7eac6daec2a8c15",
+      "first": "2026-10-30T00:00:00.000Z",
+      "last": "2026-10-30T20:59:00.000Z"
+    }
+  },
+  "results": [
+    {
+      "name": "S01-00",
+      "cost": 0.5,
+      "days": 20,
+      "operations": 3,
+      "winRate": 0.3333333333333333,
+      "pf": 0.03365724274682424,
+      "returnPct": -0.5659482244613767,
+      "drawdownPct": 0.947091228432029,
+      "peakEquity": 10022.362247013714,
+      "minEquity": 9927.441333290564,
+      "grossProfit": 1.9711698183546105,
+      "grossLoss": 58.565992264491186,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 16,
+        "no_preentry_minimum": 1,
+        "stop": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-12",
+          "entryUTC": "2026-10-12T00:14:00.000Z",
+          "exitUTC": "2026-10-12T05:14:00.000Z",
+          "entry": 4207.485,
+          "stop": 4187.44,
+          "exit": 4187.44,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.376434326643275,
+          "pnl": -48.82384324088707,
+          "equity": 9951.176156759113
+        },
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.6157129658644407,
+          "pnl": 1.9711698183546105,
+          "equity": 9953.147326577468
+        },
+        {
+          "date": "2026-10-28",
+          "entryUTC": "2026-10-28T00:02:00.000Z",
+          "exitUTC": "2026-10-28T00:26:00.000Z",
+          "entry": 4065.7,
+          "stop": 4062.22,
+          "exit": 4062.22,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.447776136583903,
+          "pnl": -9.742149023604117,
+          "equity": 9943.405177553863
+        }
+      ]
+    },
+    {
+      "name": "S01-00",
+      "cost": 1,
+      "days": 20,
+      "operations": 3,
+      "winRate": 0.3333333333333333,
+      "pf": 0.018775347394297436,
+      "returnPct": -0.5981789075851562,
+      "drawdownPct": 0.9511528222080613,
+      "peakEquity": 10021.168923734856,
+      "minEquity": 9925.852292698515,
+      "grossProfit": 1.1445917878263572,
+      "grossLoss": 60.96248254634157,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 16,
+        "no_preentry_minimum": 1,
+        "stop": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-12",
+          "entryUTC": "2026-10-12T00:14:00.000Z",
+          "exitUTC": "2026-10-12T05:14:00.000Z",
+          "entry": 4207.485,
+          "stop": 4187.44,
+          "exit": 4187.44,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.375861249703009,
+          "pnl": -50,
+          "equity": 9950
+        },
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.5897108164243452,
+          "pnl": 1.1445917878263572,
+          "equity": 9951.144591787826
+        },
+        {
+          "date": "2026-10-28",
+          "entryUTC": "2026-10-28T00:02:00.000Z",
+          "exitUTC": "2026-10-28T00:26:00.000Z",
+          "entry": 4065.7,
+          "stop": 4062.22,
+          "exit": 4062.22,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.4469827112370783,
+          "pnl": -10.962482546341569,
+          "equity": 9940.182109241485
+        }
+      ]
+    },
+    {
+      "name": "S01-00",
+      "cost": 2,
+      "days": 20,
+      "operations": 3,
+      "winRate": 0,
+      "pf": 0,
+      "returnPct": -0.6383538171791603,
+      "drawdownPct": 0.9271471122227182,
+      "peakEquity": 10017.940576094354,
+      "minEquity": 9925.059529338907,
+      "grossProfit": 0,
+      "grossLoss": 63.83538171791559,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 16,
+        "no_preentry_minimum": 1,
+        "stop": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-12",
+          "entryUTC": "2026-10-12T00:14:00.000Z",
+          "exitUTC": "2026-10-12T05:14:00.000Z",
+          "entry": 4207.485,
+          "stop": 4187.44,
+          "exit": 4187.44,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.268088001814463,
+          "pnl": -50,
+          "equity": 9950
+        },
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.5404861433658426,
+          "pnl": -0.43133612014207756,
+          "equity": 9949.568663879858
+        },
+        {
+          "date": "2026-10-28",
+          "entryUTC": "2026-10-28T00:02:00.000Z",
+          "exitUTC": "2026-10-28T00:26:00.000Z",
+          "entry": 4065.7,
+          "stop": 4062.22,
+          "exit": 4062.22,
+          "reason": "stop",
+          "ambiguity": false,
+          "qty": 2.4459937222213677,
+          "pnl": -13.404045597773512,
+          "equity": 9936.164618282084
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "cost": 0.5,
+      "days": 20,
+      "operations": 1,
+      "winRate": 1,
+      "pf": null,
+      "returnPct": 0.019808410456234604,
+      "drawdownPct": 0.28212723938497564,
+      "peakEquity": 10023.266764085078,
+      "minEquity": 9976.148725442443,
+      "grossProfit": 1.9808410456244019,
+      "grossLoss": 0,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.623640201331381,
+          "pnl": 1.9808410456244019,
+          "equity": 10001.980841045624
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "cost": 1,
+      "days": 20,
+      "operations": 1,
+      "winRate": 1,
+      "pf": null,
+      "returnPct": 0.01150343505351703,
+      "drawdownPct": 0.27764790734858,
+      "peakEquity": 10022.096181498642,
+      "minEquity": 9975.730947435693,
+      "grossProfit": 1.1503435053527937,
+      "grossLoss": 0,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.5976993129892918,
+          "pnl": 1.1503435053527937,
+          "equity": 10001.150343505353
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "cost": 2,
+      "days": 20,
+      "operations": 1,
+      "winRate": 0,
+      "pf": 0,
+      "returnPct": -0.00433503638334054,
+      "drawdownPct": 0.2691028204759596,
+      "peakEquity": 10019.86375599938,
+      "minEquity": 9974.934200340611,
+      "grossProfit": 0,
+      "grossLoss": 0.4335036383345141,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.548227279764666,
+          "pnl": -0.4335036383345141,
+          "equity": 9999.566496361665
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "cost": 0.5,
+      "days": 20,
+      "operations": 1,
+      "winRate": 1,
+      "pf": null,
+      "returnPct": 0.019808410456234604,
+      "drawdownPct": 0.28212723938497564,
+      "peakEquity": 10023.266764085078,
+      "minEquity": 9976.148725442443,
+      "grossProfit": 1.9808410456244019,
+      "grossLoss": 0,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.623640201331381,
+          "pnl": 1.9808410456244019,
+          "equity": 10001.980841045624
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "cost": 1,
+      "days": 20,
+      "operations": 1,
+      "winRate": 1,
+      "pf": null,
+      "returnPct": 0.01150343505351703,
+      "drawdownPct": 0.27764790734858,
+      "peakEquity": 10022.096181498642,
+      "minEquity": 9975.730947435693,
+      "grossProfit": 1.1503435053527937,
+      "grossLoss": 0,
+      "wins": 1,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.5976993129892918,
+          "pnl": 1.1503435053527937,
+          "equity": 10001.150343505353
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "cost": 2,
+      "days": 20,
+      "operations": 1,
+      "winRate": 0,
+      "pf": 0,
+      "returnPct": -0.00433503638334054,
+      "drawdownPct": 0.2691028204759596,
+      "peakEquity": 10019.86375599938,
+      "minEquity": 9974.934200340611,
+      "grossProfit": 0,
+      "grossLoss": 0.4335036383345141,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 17,
+        "already_above": 2,
+        "time": 1
+      },
+      "trades": [
+        {
+          "date": "2026-10-16",
+          "entryUTC": "2026-10-16T02:56:00.000Z",
+          "exitUTC": "2026-10-16T09:56:00.000Z",
+          "entry": 4177.455,
+          "stop": 4147.16,
+          "exit": 4179.175,
+          "reason": "time",
+          "ambiguity": false,
+          "qty": 1.548227279764666,
+          "pnl": -0.4335036383345141,
+          "equity": 9999.566496361665
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Four nonoverlapping blocks; repeated warmup dates counted once. Capital and P&L scaled across blocks; maximum drawdown combines within-block drawdown and earlier peaks vs later troughs.",
+    "No tick replay, measured spread or independent raw-feed verification.",
+    "Exact v0.6 implementation unavailable: these are reconstructed strategies, not exact replication.",
+    "November and December remain unexamined by this simulator."
+  ]
+}
