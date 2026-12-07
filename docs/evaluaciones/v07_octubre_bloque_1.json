@@ -1,0 +1,246 @@
+{
+  "state": "NO_OPERAR",
+  "type": "reconstructed_M1_pilot",
+  "period": [
+    "2026-10-05",
+    "2026-10-09"
+  ],
+  "audit": {
+    "2026-10-02": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "29e69c7a4ad364795a4840da6b542e201a96697c",
+      "first": "2026-10-02T00:00:00.000Z",
+      "last": "2026-10-02T20:59:00.000Z"
+    },
+    "2026-10-05": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "b909910e647194bb977cae9f1bbe276b8b05c174",
+      "first": "2026-10-05T00:00:00.000Z",
+      "last": "2026-10-05T23:59:00.000Z"
+    },
+    "2026-10-06": {
+      "status": "ok",
+      "rows": 1375,
+      "sha": "9076069bc750cf7910b56f6514ec37213e604152",
+      "first": "2026-10-06T00:00:00.000Z",
+      "last": "2026-10-06T23:59:00.000Z"
+    },
+    "2026-10-07": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "b8379d5d4789dd01e871206d9babef2be9054601",
+      "first": "2026-10-07T00:00:00.000Z",
+      "last": "2026-10-07T23:59:00.000Z"
+    },
+    "2026-10-08": {
+      "status": "ok",
+      "rows": 1376,
+      "sha": "3cb296c604c23805339a4d7f2814bec3cb871830",
+      "first": "2026-10-08T00:00:00.000Z",
+      "last": "2026-10-08T23:59:00.000Z"
+    },
+    "2026-10-09": {
+      "status": "ok",
+      "rows": 1260,
+      "sha": "9022ff67f80a453d8eff3f6c572aeee84226d676",
+      "first": "2026-10-09T00:00:00.000Z",
+      "last": "2026-10-09T20:59:00.000Z"
+    }
+  },
+  "results": [
+    {
+      "name": "S01-00",
+      "cost": 0.5,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "no_preentry_minimum": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S01-00",
+      "cost": 1,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "no_preentry_minimum": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S01-00",
+      "cost": 2,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "no_preentry_minimum": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "cost": 0.5,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "cost": 1,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "cost": 2,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "cost": 0.5,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "cost": 1,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "cost": 2,
+      "days": 5,
+      "operations": 0,
+      "winRate": null,
+      "pf": null,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "peakEquity": 10000,
+      "minEquity": 10000,
+      "grossProfit": 0,
+      "grossLoss": 0,
+      "wins": 0,
+      "ambiguous": 0,
+      "reasons": {
+        "no_breakout": 4,
+        "already_above": 1
+      },
+      "trades": []
+    }
+  ],
+  "engine_commit": "4a02493d37be2b28f50848c50916629f01c7a966",
+  "source": "parshant65-lang/Gold-XAUUSD-1m-2020-2025-Historical-Data",
+  "selftests": "9 scenario groups passed"
+}
