@@ -67,9 +67,10 @@ function signal(bars,previous,hour,filter){
   }
   return {reason:"no_breakout"};
 }
-function run(files){
+function run(files,from=START,to=END){
+  if(from<START||to>END||from>to)throw Error('invalid holdout slice');
   const parsed={},audit={};
-  for(const d of weekdays(WARMUP,END)){
+  for(const d of weekdays(prevDay(from),to)){
     const f=files[d];
     if(!f||!f.csv){audit[d]={status:"missing",error:f?.error||"no file"};continue;}
     try{const b=parse(f.csv,d);parsed[d]=b;audit[d]={status:"ok",rows:b.length,sha:f.sha||null,first:new Date(b[0].t).toISOString(),last:new Date(b[b.length-1].t).toISOString()};}
@@ -77,11 +78,11 @@ function run(files){
   }
   const results=[];
   for(const [name,hour,filter] of VARIANTS){
-    const signals=weekdays(START,END).map(d=>({d,...signal(parsed[d],parsed[prevDay(d)],hour,filter)}));
+    const signals=weekdays(from,to).map(d=>({d,...signal(parsed[d],parsed[prevDay(d)],hour,filter)}));
     for(const cost of COSTS){
-      let equity=10000,peak=equity,dd=0,wins=0,grossProfit=0,grossLoss=0,amb=0;
+      let equity=10000,peak=equity,minEquity=equity,dd=0,wins=0,grossProfit=0,grossLoss=0,amb=0;
       const reasons={},trades=[];
-      const mark=x=>{peak=Math.max(peak,x);dd=Math.max(dd,(peak-x)/peak);};
+      const mark=x=>{peak=Math.max(peak,x);minEquity=Math.min(minEquity,x);dd=Math.max(dd,(peak-x)/peak);};
       for(const s of signals){
         reasons[s.reason]=(reasons[s.reason]||0)+1;
         if(!("entry" in s))continue;
@@ -96,10 +97,10 @@ function run(files){
         if(s.ambiguous)amb++;
         trades.push({date:s.d,entryUTC:new Date(s.entryTime).toISOString(),exitUTC:new Date(s.exitTime).toISOString(),entry:s.entry,stop:s.stop,exit:s.exit,reason:s.reason,ambiguity:s.ambiguous,qty:q,pnl,equity});
       }
-      results.push({name,cost,days:signals.length,operations:trades.length,winRate:trades.length?wins/trades.length:null,pf:grossLoss?grossProfit/grossLoss:null,returnPct:(equity/10000-1)*100,drawdownPct:dd*100,ambiguous:amb,reasons,trades});
+      results.push({name,cost,days:signals.length,operations:trades.length,winRate:trades.length?wins/trades.length:null,pf:grossLoss?grossProfit/grossLoss:null,returnPct:(equity/10000-1)*100,drawdownPct:dd*100,peakEquity:peak,minEquity,grossProfit,grossLoss,wins,ambiguous:amb,reasons,trades});
     }
   }
-  return {state:"NO_OPERAR",type:"reconstructed_M1_pilot",period:[START,END],audit,results};
+  return {state:"NO_OPERAR",type:"reconstructed_M1_pilot",period:[from,to],audit,results};
 }
 function selftest(){
   const d="2026-10-05",base=start(d),b=(i,o,h,l,c,v=1)=>({t:base+i*MIN,o,h,l,c,v});
@@ -122,7 +123,7 @@ function selftest(){
   return "9 scenario groups passed";
 }
 if(typeof module!=="undefined"){
-  module.exports={run,selftest,weekdays,WARMUP,END};
+  module.exports={run,selftest,weekdays,prevDay,WARMUP,END};
   if(require.main===module){
     const fs=require("node:fs"),path=require("node:path");
     if(process.argv[2]==="--selftest")console.log(selftest());
