@@ -109,7 +109,7 @@ function selftest(){
   eq(signal(bars,prev,120,false).reason,"no_breakout");
   bars[121]=b(121,99,101,97,100);
   let s=signal(bars,prev,120,false);eq(s.entry,100);eq(s.stop,98);eq(s.exit,98);eq(s.ambiguous,true);
-  bars[121]=b(121,99,101,98.5,100);s=signal(bars,prev,120,false);eq(s.reason,"time");eq(s.exitTime,base+541*MIN);
+  bars[121]=b(121,99,101,98.5,100);for(let i=122;i<bars.length;i++)bars[i]=b(i,99,99.5,98.5,99);s=signal(bars,prev,120,false);eq(s.reason,"time");eq(s.exitTime,base+541*MIN);
   // Prior bar closes below a deliberately elevated accumulated VWAP.
   const rejected=bars.map(x=>({...x}));rejected[0]=b(0,105,106,104,105,10000);
   eq(signal(rejected,prev,120,true).reason,"vwap_reject");
