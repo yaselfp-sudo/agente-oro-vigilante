@@ -1,0 +1,287 @@
+{
+  "state": "NO_OPERAR",
+  "source": "https://github.com/Touhid-HZ/xauusd-tick-data-2026/blob/main/data/daily/XAUUSD_2026_daily_ohlcv.csv",
+  "dailyBlob": "bc94ff832eaa4771dafb9d801b2e6cb1846c52f9",
+  "interpretation": "Aggregated provider-reported daily mean spread, weighted by reported ticks; not executed tick replay, not fill-time spread; November–December daily metadata inspected for availability/spread only, not strategy results. M1 cross-check limited to previous-day highs for three pilot trade dates; different feed price series expected.",
+  "audit": [
+    {
+      "name": "October M1 pilot",
+      "from": "2026-10-05",
+      "to": "2026-10-30",
+      "days": 20,
+      "ticksReported": 5896610,
+      "meanOfDailySpreads": 0.541115,
+      "weightedByTicks": 0.5325548939644982,
+      "minDailyMean": 0.4944,
+      "maxDailyMean": 0.6247,
+      "daysAboveHalf": 17,
+      "daysData": [
+        {
+          "date": "2026-10-05",
+          "ticks": 237465,
+          "avgSpread": 0.6044
+        },
+        {
+          "date": "2026-10-06",
+          "ticks": 204445,
+          "avgSpread": 0.5499
+        },
+        {
+          "date": "2026-10-07",
+          "ticks": 232709,
+          "avgSpread": 0.5706
+        },
+        {
+          "date": "2026-10-08",
+          "ticks": 229310,
+          "avgSpread": 0.5908
+        },
+        {
+          "date": "2026-10-09",
+          "ticks": 195572,
+          "avgSpread": 0.5641
+        },
+        {
+          "date": "2026-10-12",
+          "ticks": 187834,
+          "avgSpread": 0.6102
+        },
+        {
+          "date": "2026-10-13",
+          "ticks": 222747,
+          "avgSpread": 0.536
+        },
+        {
+          "date": "2026-10-14",
+          "ticks": 334503,
+          "avgSpread": 0.5112
+        },
+        {
+          "date": "2026-10-15",
+          "ticks": 314841,
+          "avgSpread": 0.4944
+        },
+        {
+          "date": "2026-10-16",
+          "ticks": 325050,
+          "avgSpread": 0.4999
+        },
+        {
+          "date": "2026-10-19",
+          "ticks": 413718,
+          "avgSpread": 0.5025
+        },
+        {
+          "date": "2026-10-20",
+          "ticks": 375258,
+          "avgSpread": 0.5232
+        },
+        {
+          "date": "2026-10-21",
+          "ticks": 341499,
+          "avgSpread": 0.5151
+        },
+        {
+          "date": "2026-10-22",
+          "ticks": 434357,
+          "avgSpread": 0.4953
+        },
+        {
+          "date": "2026-10-23",
+          "ticks": 365847,
+          "avgSpread": 0.5267
+        },
+        {
+          "date": "2026-10-26",
+          "ticks": 217117,
+          "avgSpread": 0.5448
+        },
+        {
+          "date": "2026-10-27",
+          "ticks": 217126,
+          "avgSpread": 0.5268
+        },
+        {
+          "date": "2026-10-28",
+          "ticks": 206571,
+          "avgSpread": 0.6247
+        },
+        {
+          "date": "2026-10-29",
+          "ticks": 368687,
+          "avgSpread": 0.523
+        },
+        {
+          "date": "2026-10-30",
+          "ticks": 471954,
+          "avgSpread": 0.5087
+        }
+      ]
+    },
+    {
+      "name": "November–December reserved",
+      "from": "2026-11-02",
+      "to": "2026-12-04",
+      "days": 25,
+      "ticksReported": 14579286,
+      "meanOfDailySpreads": 0.49918799999999997,
+      "weightedByTicks": 0.4959285861324073,
+      "minDailyMean": 0.4285,
+      "maxDailyMean": 0.5628,
+      "daysAboveHalf": 12,
+      "daysData": [
+        {
+          "date": "2026-11-02",
+          "ticks": 502413,
+          "avgSpread": 0.5434
+        },
+        {
+          "date": "2026-11-03",
+          "ticks": 424125,
+          "avgSpread": 0.5198
+        },
+        {
+          "date": "2026-11-04",
+          "ticks": 536768,
+          "avgSpread": 0.5429
+        },
+        {
+          "date": "2026-11-05",
+          "ticks": 589903,
+          "avgSpread": 0.5623
+        },
+        {
+          "date": "2026-11-06",
+          "ticks": 527107,
+          "avgSpread": 0.5569
+        },
+        {
+          "date": "2026-11-09",
+          "ticks": 593799,
+          "avgSpread": 0.5605
+        },
+        {
+          "date": "2026-11-10",
+          "ticks": 534766,
+          "avgSpread": 0.5628
+        },
+        {
+          "date": "2026-11-11",
+          "ticks": 407971,
+          "avgSpread": 0.5473
+        },
+        {
+          "date": "2026-11-12",
+          "ticks": 527096,
+          "avgSpread": 0.5071
+        },
+        {
+          "date": "2026-11-13",
+          "ticks": 461923,
+          "avgSpread": 0.4988
+        },
+        {
+          "date": "2026-11-16",
+          "ticks": 650615,
+          "avgSpread": 0.5423
+        },
+        {
+          "date": "2026-11-17",
+          "ticks": 601319,
+          "avgSpread": 0.5446
+        },
+        {
+          "date": "2026-11-18",
+          "ticks": 685800,
+          "avgSpread": 0.4952
+        },
+        {
+          "date": "2026-11-19",
+          "ticks": 690321,
+          "avgSpread": 0.4535
+        },
+        {
+          "date": "2026-11-20",
+          "ticks": 839760,
+          "avgSpread": 0.4382
+        },
+        {
+          "date": "2026-11-23",
+          "ticks": 722488,
+          "avgSpread": 0.4432
+        },
+        {
+          "date": "2026-11-24",
+          "ticks": 712833,
+          "avgSpread": 0.4374
+        },
+        {
+          "date": "2026-11-25",
+          "ticks": 783669,
+          "avgSpread": 0.4991
+        },
+        {
+          "date": "2026-11-26",
+          "ticks": 466336,
+          "avgSpread": 0.5082
+        },
+        {
+          "date": "2026-11-27",
+          "ticks": 524954,
+          "avgSpread": 0.4711
+        },
+        {
+          "date": "2026-11-30",
+          "ticks": 557876,
+          "avgSpread": 0.4502
+        },
+        {
+          "date": "2026-12-01",
+          "ticks": 539322,
+          "avgSpread": 0.4485
+        },
+        {
+          "date": "2026-12-02",
+          "ticks": 499909,
+          "avgSpread": 0.4285
+        },
+        {
+          "date": "2026-12-03",
+          "ticks": 607986,
+          "avgSpread": 0.4491
+        },
+        {
+          "date": "2026-12-04",
+          "ticks": 590227,
+          "avgSpread": 0.4688
+        }
+      ]
+    }
+  ],
+  "sample": [
+    {
+      "date": "2026-10-09",
+      "m1Blob": "9022ff67f80a453d8eff3f6c572aeee84226d676",
+      "m1Bars": 1260,
+      "m1High": 4207.485,
+      "dukaMidHigh": 4207.62,
+      "delta": -0.13500000000021828
+    },
+    {
+      "date": "2026-10-15",
+      "m1Blob": "ccb649a0fed50c01863776cf3104875f598cffcd",
+      "m1Bars": 1376,
+      "m1High": 4177.455,
+      "dukaMidHigh": 4177.572,
+      "delta": -0.11700000000018917
+    },
+    {
+      "date": "2026-10-27",
+      "m1Blob": "e19650804d2211de84d2406a38cccda6d8dcfce9",
+      "m1Bars": 1376,
+      "m1High": 4065.7,
+      "dukaMidHigh": 4065.773,
+      "delta": -0.07300000000032014
+    }
+  ]
+}
