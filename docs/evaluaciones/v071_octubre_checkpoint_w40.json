@@ -1,0 +1,459 @@
+{
+  "state": "NO_OPERAR",
+  "period": [
+    "2026-10-05",
+    "2026-10-30"
+  ],
+  "file": {
+    "name": "XAUUSD_2026_w40.csv.gz",
+    "rows": 1233568,
+    "integrity": {
+      "bytes": 9048758,
+      "uncompressed": 74012942,
+      "crc32": "c8fe1efd"
+    }
+  },
+  "audit": {
+    "2026-10-01": {
+      "ticks": 295833,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3600560,
+      "high": 4193.030000000001,
+      "first": "2026-10-01T00:00:00.017Z",
+      "last": "2026-10-01T23:59:57.675Z"
+    },
+    "2026-10-02": {
+      "ticks": 255268,
+      "minutes": 1260,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 20870,
+      "high": 4227.0705,
+      "first": "2026-10-02T00:00:00.083Z",
+      "last": "2026-10-02T20:59:02.926Z"
+    },
+    "2026-10-04": {
+      "ticks": 7848,
+      "minutes": 120,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 22809,
+      "high": 4148.535,
+      "first": "2026-10-04T22:00:02.078Z",
+      "last": "2026-10-04T23:59:58.064Z"
+    },
+    "2026-10-05": {
+      "ticks": 237465,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3603628,
+      "high": 4170.42,
+      "first": "2026-10-05T00:00:00.118Z",
+      "last": "2026-10-05T23:59:59.062Z"
+    },
+    "2026-10-06": {
+      "ticks": 204445,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3604764,
+      "high": 4184.43,
+      "first": "2026-10-06T00:00:00.216Z",
+      "last": "2026-10-06T23:59:59.570Z"
+    },
+    "2026-10-07": {
+      "ticks": 232709,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3604376,
+      "high": 4169.75,
+      "first": "2026-10-07T00:00:00.072Z",
+      "last": "2026-10-07T23:59:58.382Z"
+    }
+  },
+  "checkpoint": {
+    "prev": {
+      "d": "2026-10-07",
+      "bars": {
+        "size": 1380
+      },
+      "high": 4169.75,
+      "crossed": 0
+    },
+    "last": 1791417598382,
+    "states": [
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 0,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 0.5,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 1,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 2,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 0,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 0.5,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 1,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 2,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 0,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 0.5,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 1,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 2,
+        "equity": 10000,
+        "peak": 10000,
+        "dd": 0,
+        "gain": 0,
+        "loss": 0,
+        "wins": 0,
+        "reasons": {
+          "no_breakout": 3
+        },
+        "trades": []
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 0,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 0.5,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 1,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 2,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 0,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 0.5,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 1,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 2,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 0,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 0.5,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 1,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 2,
+      "operations": 0,
+      "returnPct": 0,
+      "drawdownPct": 0,
+      "winRate": null,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 3
+      },
+      "spread": null,
+      "trades": []
+    }
+  ],
+  "source": "Touhid-HZ/xauusd-tick-data-2026",
+  "sourceBlob": "acfad931b39d42c6d26716b210f074296bae1b76",
+  "manifestBlob": "4c71f375ce41d334871f211e457249a89818c56c",
+  "engineBlob": "18e089be102dfe9deef5bfdb231f37057c421e4d",
+  "decoderBlob": "e079084d941cb1e020dba48da86f7c94a4454526",
+  "runnerBlob": "f448aa6b43bfe5789d767725e3428b74312086d4"
+}
