@@ -1,0 +1,1360 @@
+{
+  "state": "NO_OPERAR",
+  "period": [
+    "2026-11-02",
+    "2026-12-04"
+  ],
+  "file": {
+    "name": "XAUUSD_2026_w46.csv.gz",
+    "rows": 2946657,
+    "integrity": {
+      "bytes": 24694219,
+      "uncompressed": 176799460,
+      "crc32": "fc3c21f7"
+    }
+  },
+  "audit": {
+    "2026-11-12": {
+      "ticks": 527096,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3600683,
+      "high": 4000.6175000000003,
+      "first": "2026-11-12T00:00:00.079Z",
+      "last": "2026-11-12T23:59:59.617Z"
+    },
+    "2026-11-13": {
+      "ticks": 461923,
+      "minutes": 1320,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 8123,
+      "high": 3923.215,
+      "first": "2026-11-13T00:00:00.069Z",
+      "last": "2026-11-13T21:59:59.905Z"
+    },
+    "2026-11-15": {
+      "ticks": 19904,
+      "minutes": 60,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 7023,
+      "high": 3901.342,
+      "first": "2026-11-15T23:00:01.107Z",
+      "last": "2026-11-15T23:59:59.920Z"
+    },
+    "2026-11-16": {
+      "ticks": 650615,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3601201,
+      "high": 3900.4624999999996,
+      "first": "2026-11-16T00:00:00.021Z",
+      "last": "2026-11-16T23:59:59.277Z"
+    },
+    "2026-11-17": {
+      "ticks": 601319,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3600657,
+      "high": 3891.0235000000002,
+      "first": "2026-11-17T00:00:00.082Z",
+      "last": "2026-11-17T23:59:59.743Z"
+    },
+    "2026-11-18": {
+      "ticks": 685800,
+      "minutes": 1380,
+      "crossed": 0,
+      "timestampTies": 0,
+      "largestGapMs": 3600922,
+      "high": 3849.4025,
+      "first": "2026-11-18T00:00:00.096Z",
+      "last": "2026-11-18T23:59:58.999Z"
+    }
+  },
+  "checkpoint": {
+    "prev": {
+      "d": "2026-11-18",
+      "bars": {
+        "size": 1380
+      },
+      "high": 3849.4025,
+      "crossed": 0
+    },
+    "last": 1795046398999,
+    "states": [
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 0,
+        "equity": 10178.618262315973,
+        "peak": 10253.600023327035,
+        "dd": 0.009166137139977151,
+        "gain": 199.25090020810603,
+        "loss": 20.63263789213306,
+        "wins": 2,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 3
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.184,
+            "exit": 4043.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9565441971246312,
+            "notional": 3799.5695551113063,
+            "pnl": 68.54595716595031,
+            "equity": 10068.54595716595,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-05",
+            "entryUTC": "2026-11-05T00:17:56.379Z",
+            "exitUTC": "2026-11-05T07:17:56.474Z",
+            "threshold": 4071.6310000000003,
+            "stop": 4061.34,
+            "entry": 4071.945,
+            "exit": 4124.805,
+            "entrySpread": 0.47000000000025466,
+            "exitSpread": 0.6279999999997017,
+            "qty": 2.472662562280667,
+            "notional": 10068.54595716595,
+            "pnl": 130.70494304215572,
+            "equity": 10199.250900208106,
+            "riskFraction": 0.0026044064937026457,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 13613,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-09",
+            "entryUTC": "2026-11-09T01:00:00.410Z",
+            "exitUTC": "2026-11-09T08:00:00.412Z",
+            "threshold": 4106.987499999999,
+            "stop": 4055.0175,
+            "entry": 4107.683,
+            "exit": 4086.375,
+            "entrySpread": 0.7759999999998399,
+            "exitSpread": 0.4299999999998363,
+            "qty": 0.968304763099951,
+            "notional": 3977.4890142046956,
+            "pnl": -20.63263789213306,
+            "equity": 10178.618262315973,
+            "riskFraction": 0.005,
+            "lossFraction": 0.0020229562047259834,
+            "sameTimestamp": false,
+            "windowGapMs": 5928,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 0.5,
+        "equity": 10175.955667798531,
+        "peak": 10251.208701951873,
+        "dd": 0.009166689778333178,
+        "gain": 196.8689779970773,
+        "loss": 20.91331019854624,
+        "wins": 2,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 3
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.434,
+            "exit": 4043.594,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9474811214386584,
+            "notional": 3763.8062211610554,
+            "pnl": 67.42275660157429,
+            "equity": 10067.422756601574,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-05",
+            "entryUTC": "2026-11-05T00:17:56.379Z",
+            "exitUTC": "2026-11-05T07:17:56.474Z",
+            "threshold": 4071.6310000000003,
+            "stop": 4061.34,
+            "entry": 4072.195,
+            "exit": 4124.555,
+            "entrySpread": 0.47000000000025466,
+            "exitSpread": 0.6279999999997017,
+            "qty": 2.4722349387987497,
+            "notional": 10067.422756601574,
+            "pnl": 129.44622139550302,
+            "equity": 10196.868977997077,
+            "riskFraction": 0.0027270305081166344,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 13613,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-09",
+            "entryUTC": "2026-11-09T01:00:00.410Z",
+            "exitUTC": "2026-11-09T08:00:00.412Z",
+            "threshold": 4106.987499999999,
+            "stop": 4055.0175,
+            "entry": 4107.933,
+            "exit": 4086.125,
+            "entrySpread": 0.7759999999998399,
+            "exitSpread": 0.4299999999998363,
+            "qty": 0.9589742387447748,
+            "notional": 3939.4019214895393,
+            "pnl": -20.91331019854624,
+            "equity": 10175.955667798531,
+            "riskFraction": 0.005,
+            "lossFraction": 0.0020509540961714057,
+            "sameTimestamp": false,
+            "windowGapMs": 5928,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 1,
+        "equity": 10173.320263260272,
+        "peak": 10248.83927882752,
+        "dd": 0.009167242483331589,
+        "gain": 194.508839084805,
+        "loss": 21.188575824533473,
+        "wins": 2,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 3
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.684,
+            "exit": 4043.344,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9385881756661659,
+            "notional": 3728.714228058167,
+            "pnl": 66.32064049257133,
+            "equity": 10066.320640492571,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-05",
+            "entryUTC": "2026-11-05T00:17:56.379Z",
+            "exitUTC": "2026-11-05T07:17:56.474Z",
+            "threshold": 4071.6310000000003,
+            "stop": 4061.34,
+            "entry": 4072.445,
+            "exit": 4124.305,
+            "entrySpread": 0.47000000000025466,
+            "exitSpread": 0.6279999999997017,
+            "qty": 2.4718125451645316,
+            "notional": 10066.320640492571,
+            "pnl": 128.18819859223368,
+            "equity": 10194.508839084805,
+            "riskFraction": 0.002849639467199684,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 13613,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-09",
+            "entryUTC": "2026-11-09T01:00:00.410Z",
+            "exitUTC": "2026-11-09T08:00:00.412Z",
+            "threshold": 4106.987499999999,
+            "stop": 4055.0175,
+            "entry": 4108.183,
+            "exit": 4085.875,
+            "entrySpread": 0.7759999999998399,
+            "exitSpread": 0.4299999999998363,
+            "qty": 0.9498196084155364,
+            "notional": 3902.032768359363,
+            "pnl": -21.188575824533473,
+            "equity": 10173.320263260272,
+            "riskFraction": 0.005,
+            "lossFraction": 0.002078430276434548,
+            "sameTimestamp": false,
+            "windowGapMs": 5928,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-00",
+        "hour": 0,
+        "filter": false,
+        "extra": 2,
+        "equity": 10168.12803215639,
+        "peak": 10244.16372298679,
+        "dd": 0.00916834809330452,
+        "gain": 189.8515194761767,
+        "loss": 21.723487319786727,
+        "wins": 2,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 3
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3973.184,
+            "exit": 4042.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9212938651041551,
+            "notional": 3660.470044129988,
+            "pnl": 64.17733064315507,
+            "equity": 10064.177330643155,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-05",
+            "entryUTC": "2026-11-05T00:17:56.379Z",
+            "exitUTC": "2026-11-05T07:17:56.474Z",
+            "threshold": 4071.6310000000003,
+            "stop": 4061.34,
+            "entry": 4072.945,
+            "exit": 4123.805,
+            "entrySpread": 0.47000000000025466,
+            "exitSpread": 0.6279999999997017,
+            "qty": 2.4709828712745088,
+            "notional": 10064.177330643155,
+            "pnl": 125.67418883302162,
+            "equity": 10189.851519476177,
+            "riskFraction": 0.003094812230462237,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 13613,
+            "reason": "time"
+          },
+          {
+            "d": "2026-11-09",
+            "entryUTC": "2026-11-09T01:00:00.410Z",
+            "exitUTC": "2026-11-09T08:00:00.412Z",
+            "threshold": 4106.987499999999,
+            "stop": 4055.0175,
+            "entry": 4108.683,
+            "exit": 4085.375,
+            "entrySpread": 0.7759999999998399,
+            "exitSpread": 0.4299999999998363,
+            "qty": 0.9320185052250656,
+            "notional": 3829.368588103638,
+            "pnl": -21.723487319786727,
+            "equity": 10168.12803215639,
+            "riskFraction": 0.005,
+            "lossFraction": 0.0021318747656200836,
+            "sameTimestamp": false,
+            "windowGapMs": 5928,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 0,
+        "equity": 10068.54595716595,
+        "peak": 10075.691342318472,
+        "dd": 0.0016853249774485075,
+        "gain": 68.54595716595031,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.184,
+            "exit": 4043.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9565441971246312,
+            "notional": 3799.5695551113063,
+            "pnl": 68.54595716595031,
+            "equity": 10068.54595716595,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 0.5,
+        "equity": 10067.422756601574,
+        "peak": 10074.500440578722,
+        "dd": 0.0016695513122001065,
+        "gain": 67.42275660157429,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.434,
+            "exit": 4043.594,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9474811214386584,
+            "notional": 3763.8062211610554,
+            "pnl": 67.42275660157429,
+            "equity": 10067.422756601574,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 1,
+        "equity": 10066.320640492571,
+        "peak": 10073.331894164798,
+        "dd": 0.00165407017380366,
+        "gain": 66.32064049257133,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.684,
+            "exit": 4043.344,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9385881756661659,
+            "notional": 3728.714228058167,
+            "pnl": 66.32064049257133,
+            "equity": 10066.320640492571,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S01-02",
+        "hour": 2,
+        "filter": false,
+        "extra": 2,
+        "equity": 10064.177330643155,
+        "peak": 10071.059395815482,
+        "dd": 0.0016239535202891885,
+        "gain": 64.17733064315507,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3973.184,
+            "exit": 4042.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9212938651041551,
+            "notional": 3660.470044129988,
+            "pnl": 64.17733064315507,
+            "equity": 10064.177330643155,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 0,
+        "equity": 10068.54595716595,
+        "peak": 10075.691342318472,
+        "dd": 0.0016853249774485075,
+        "gain": 68.54595716595031,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.184,
+            "exit": 4043.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9565441971246312,
+            "notional": 3799.5695551113063,
+            "pnl": 68.54595716595031,
+            "equity": 10068.54595716595,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 0.5,
+        "equity": 10067.422756601574,
+        "peak": 10074.500440578722,
+        "dd": 0.0016695513122001065,
+        "gain": 67.42275660157429,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.434,
+            "exit": 4043.594,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9474811214386584,
+            "notional": 3763.8062211610554,
+            "pnl": 67.42275660157429,
+            "equity": 10067.422756601574,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 1,
+        "equity": 10066.320640492571,
+        "peak": 10073.331894164798,
+        "dd": 0.00165407017380366,
+        "gain": 66.32064049257133,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3972.684,
+            "exit": 4043.344,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9385881756661659,
+            "notional": 3728.714228058167,
+            "pnl": 66.32064049257133,
+            "equity": 10066.320640492571,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      },
+      {
+        "name": "S03-02",
+        "hour": 2,
+        "filter": true,
+        "extra": 2,
+        "equity": 10064.177330643155,
+        "peak": 10071.059395815482,
+        "dd": 0.0016239535202891885,
+        "gain": 64.17733064315507,
+        "loss": 0,
+        "wins": 1,
+        "reasons": {
+          "no_breakout": 10,
+          "time": 1,
+          "already_above": 2
+        },
+        "trades": [
+          {
+            "d": "2026-11-04",
+            "entryUTC": "2026-11-04T05:34:51.329Z",
+            "exitUTC": "2026-11-04T12:34:51.333Z",
+            "threshold": 3971.179,
+            "stop": 3919.9125000000004,
+            "entry": 3973.184,
+            "exit": 4042.844,
+            "entrySpread": 0.6080000000001746,
+            "exitSpread": 0.4519999999997708,
+            "qty": 0.9212938651041551,
+            "notional": 3660.470044129988,
+            "pnl": 64.17733064315507,
+            "equity": 10064.177330643155,
+            "riskFraction": 0.005,
+            "lossFraction": 0,
+            "sameTimestamp": false,
+            "windowGapMs": 6382,
+            "reason": "time"
+          }
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 0,
+      "operations": 3,
+      "returnPct": 1.7861826231597266,
+      "drawdownPct": 0.9166137139977151,
+      "winRate": 0.6666666666666666,
+      "pf": 9.657073479881001,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 3
+      },
+      "spread": {
+        "entryMean": 0.6180000000000897,
+        "exitMean": 0.5033333333331029
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.184,
+          "exit": 4043.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9565441971246312,
+          "notional": 3799.5695551113063,
+          "pnl": 68.54595716595031,
+          "equity": 10068.54595716595,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-05",
+          "entryUTC": "2026-11-05T00:17:56.379Z",
+          "exitUTC": "2026-11-05T07:17:56.474Z",
+          "threshold": 4071.6310000000003,
+          "stop": 4061.34,
+          "entry": 4071.945,
+          "exit": 4124.805,
+          "entrySpread": 0.47000000000025466,
+          "exitSpread": 0.6279999999997017,
+          "qty": 2.472662562280667,
+          "notional": 10068.54595716595,
+          "pnl": 130.70494304215572,
+          "equity": 10199.250900208106,
+          "riskFraction": 0.0026044064937026457,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 13613,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-09",
+          "entryUTC": "2026-11-09T01:00:00.410Z",
+          "exitUTC": "2026-11-09T08:00:00.412Z",
+          "threshold": 4106.987499999999,
+          "stop": 4055.0175,
+          "entry": 4107.683,
+          "exit": 4086.375,
+          "entrySpread": 0.7759999999998399,
+          "exitSpread": 0.4299999999998363,
+          "qty": 0.968304763099951,
+          "notional": 3977.4890142046956,
+          "pnl": -20.63263789213306,
+          "equity": 10178.618262315973,
+          "riskFraction": 0.005,
+          "lossFraction": 0.0020229562047259834,
+          "sameTimestamp": false,
+          "windowGapMs": 5928,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 0.5,
+      "operations": 3,
+      "returnPct": 1.7595566779853078,
+      "drawdownPct": 0.9166689778333178,
+      "winRate": 0.6666666666666666,
+      "pf": 9.41357327596864,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 3
+      },
+      "spread": {
+        "entryMean": 0.6180000000000897,
+        "exitMean": 0.5033333333331029
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.434,
+          "exit": 4043.594,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9474811214386584,
+          "notional": 3763.8062211610554,
+          "pnl": 67.42275660157429,
+          "equity": 10067.422756601574,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-05",
+          "entryUTC": "2026-11-05T00:17:56.379Z",
+          "exitUTC": "2026-11-05T07:17:56.474Z",
+          "threshold": 4071.6310000000003,
+          "stop": 4061.34,
+          "entry": 4072.195,
+          "exit": 4124.555,
+          "entrySpread": 0.47000000000025466,
+          "exitSpread": 0.6279999999997017,
+          "qty": 2.4722349387987497,
+          "notional": 10067.422756601574,
+          "pnl": 129.44622139550302,
+          "equity": 10196.868977997077,
+          "riskFraction": 0.0027270305081166344,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 13613,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-09",
+          "entryUTC": "2026-11-09T01:00:00.410Z",
+          "exitUTC": "2026-11-09T08:00:00.412Z",
+          "threshold": 4106.987499999999,
+          "stop": 4055.0175,
+          "entry": 4107.933,
+          "exit": 4086.125,
+          "entrySpread": 0.7759999999998399,
+          "exitSpread": 0.4299999999998363,
+          "qty": 0.9589742387447748,
+          "notional": 3939.4019214895393,
+          "pnl": -20.91331019854624,
+          "equity": 10175.955667798531,
+          "riskFraction": 0.005,
+          "lossFraction": 0.0020509540961714057,
+          "sameTimestamp": false,
+          "windowGapMs": 5928,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 1,
+      "operations": 3,
+      "returnPct": 1.7332026326027261,
+      "drawdownPct": 0.9167242483331589,
+      "winRate": 0.6666666666666666,
+      "pf": 9.179892065213291,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 3
+      },
+      "spread": {
+        "entryMean": 0.6180000000000897,
+        "exitMean": 0.5033333333331029
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.684,
+          "exit": 4043.344,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9385881756661659,
+          "notional": 3728.714228058167,
+          "pnl": 66.32064049257133,
+          "equity": 10066.320640492571,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-05",
+          "entryUTC": "2026-11-05T00:17:56.379Z",
+          "exitUTC": "2026-11-05T07:17:56.474Z",
+          "threshold": 4071.6310000000003,
+          "stop": 4061.34,
+          "entry": 4072.445,
+          "exit": 4124.305,
+          "entrySpread": 0.47000000000025466,
+          "exitSpread": 0.6279999999997017,
+          "qty": 2.4718125451645316,
+          "notional": 10066.320640492571,
+          "pnl": 128.18819859223368,
+          "equity": 10194.508839084805,
+          "riskFraction": 0.002849639467199684,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 13613,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-09",
+          "entryUTC": "2026-11-09T01:00:00.410Z",
+          "exitUTC": "2026-11-09T08:00:00.412Z",
+          "threshold": 4106.987499999999,
+          "stop": 4055.0175,
+          "entry": 4108.183,
+          "exit": 4085.875,
+          "entrySpread": 0.7759999999998399,
+          "exitSpread": 0.4299999999998363,
+          "qty": 0.9498196084155364,
+          "notional": 3902.032768359363,
+          "pnl": -21.188575824533473,
+          "equity": 10173.320263260272,
+          "riskFraction": 0.005,
+          "lossFraction": 0.002078430276434548,
+          "sameTimestamp": false,
+          "windowGapMs": 5928,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-00",
+      "extraCostPerOz": 2,
+      "operations": 3,
+      "returnPct": 1.6812803215638938,
+      "drawdownPct": 0.916834809330452,
+      "winRate": 0.6666666666666666,
+      "pf": 8.739458664320964,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 3
+      },
+      "spread": {
+        "entryMean": 0.6180000000000897,
+        "exitMean": 0.5033333333331029
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3973.184,
+          "exit": 4042.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9212938651041551,
+          "notional": 3660.470044129988,
+          "pnl": 64.17733064315507,
+          "equity": 10064.177330643155,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-05",
+          "entryUTC": "2026-11-05T00:17:56.379Z",
+          "exitUTC": "2026-11-05T07:17:56.474Z",
+          "threshold": 4071.6310000000003,
+          "stop": 4061.34,
+          "entry": 4072.945,
+          "exit": 4123.805,
+          "entrySpread": 0.47000000000025466,
+          "exitSpread": 0.6279999999997017,
+          "qty": 2.4709828712745088,
+          "notional": 10064.177330643155,
+          "pnl": 125.67418883302162,
+          "equity": 10189.851519476177,
+          "riskFraction": 0.003094812230462237,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 13613,
+          "reason": "time"
+        },
+        {
+          "d": "2026-11-09",
+          "entryUTC": "2026-11-09T01:00:00.410Z",
+          "exitUTC": "2026-11-09T08:00:00.412Z",
+          "threshold": 4106.987499999999,
+          "stop": 4055.0175,
+          "entry": 4108.683,
+          "exit": 4085.375,
+          "entrySpread": 0.7759999999998399,
+          "exitSpread": 0.4299999999998363,
+          "qty": 0.9320185052250656,
+          "notional": 3829.368588103638,
+          "pnl": -21.723487319786727,
+          "equity": 10168.12803215639,
+          "riskFraction": 0.005,
+          "lossFraction": 0.0021318747656200836,
+          "sameTimestamp": false,
+          "windowGapMs": 5928,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 0,
+      "operations": 1,
+      "returnPct": 0.685459571659508,
+      "drawdownPct": 0.16853249774485074,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.184,
+          "exit": 4043.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9565441971246312,
+          "notional": 3799.5695551113063,
+          "pnl": 68.54595716595031,
+          "equity": 10068.54595716595,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 0.5,
+      "operations": 1,
+      "returnPct": 0.6742275660157393,
+      "drawdownPct": 0.16695513122001066,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.434,
+          "exit": 4043.594,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9474811214386584,
+          "notional": 3763.8062211610554,
+          "pnl": 67.42275660157429,
+          "equity": 10067.422756601574,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 1,
+      "operations": 1,
+      "returnPct": 0.6632064049257202,
+      "drawdownPct": 0.165407017380366,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.684,
+          "exit": 4043.344,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9385881756661659,
+          "notional": 3728.714228058167,
+          "pnl": 66.32064049257133,
+          "equity": 10066.320640492571,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S01-02",
+      "extraCostPerOz": 2,
+      "operations": 1,
+      "returnPct": 0.6417733064315589,
+      "drawdownPct": 0.16239535202891886,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3973.184,
+          "exit": 4042.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9212938651041551,
+          "notional": 3660.470044129988,
+          "pnl": 64.17733064315507,
+          "equity": 10064.177330643155,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 0,
+      "operations": 1,
+      "returnPct": 0.685459571659508,
+      "drawdownPct": 0.16853249774485074,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.184,
+          "exit": 4043.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9565441971246312,
+          "notional": 3799.5695551113063,
+          "pnl": 68.54595716595031,
+          "equity": 10068.54595716595,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 0.5,
+      "operations": 1,
+      "returnPct": 0.6742275660157393,
+      "drawdownPct": 0.16695513122001066,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.434,
+          "exit": 4043.594,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9474811214386584,
+          "notional": 3763.8062211610554,
+          "pnl": 67.42275660157429,
+          "equity": 10067.422756601574,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 1,
+      "operations": 1,
+      "returnPct": 0.6632064049257202,
+      "drawdownPct": 0.165407017380366,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3972.684,
+          "exit": 4043.344,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9385881756661659,
+          "notional": 3728.714228058167,
+          "pnl": 66.32064049257133,
+          "equity": 10066.320640492571,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    },
+    {
+      "name": "S03-02",
+      "extraCostPerOz": 2,
+      "operations": 1,
+      "returnPct": 0.6417733064315589,
+      "drawdownPct": 0.16239535202891886,
+      "winRate": 1,
+      "pf": null,
+      "reasons": {
+        "no_breakout": 10,
+        "time": 1,
+        "already_above": 2
+      },
+      "spread": {
+        "entryMean": 0.6080000000001746,
+        "exitMean": 0.4519999999997708
+      },
+      "trades": [
+        {
+          "d": "2026-11-04",
+          "entryUTC": "2026-11-04T05:34:51.329Z",
+          "exitUTC": "2026-11-04T12:34:51.333Z",
+          "threshold": 3971.179,
+          "stop": 3919.9125000000004,
+          "entry": 3973.184,
+          "exit": 4042.844,
+          "entrySpread": 0.6080000000001746,
+          "exitSpread": 0.4519999999997708,
+          "qty": 0.9212938651041551,
+          "notional": 3660.470044129988,
+          "pnl": 64.17733064315507,
+          "equity": 10064.177330643155,
+          "riskFraction": 0.005,
+          "lossFraction": 0,
+          "sameTimestamp": false,
+          "windowGapMs": 6382,
+          "reason": "time"
+        }
+      ]
+    }
+  ],
+  "source": "Touhid-HZ/xauusd-tick-data-2026",
+  "sourceBlob": "5fdc071397d0161804bef7221b9a0d077cbfda58",
+  "manifestBlob": "4c71f375ce41d334871f211e457249a89818c56c",
+  "engineBlob": "18e089be102dfe9deef5bfdb231f37057c421e4d",
+  "decoderBlob": "e079084d941cb1e020dba48da86f7c94a4454526",
+  "runnerBlob": "f448aa6b43bfe5789d767725e3428b74312086d4",
+  "previousCheckpointBlob": "e9c5257219075c2f4249b95d6f8ba3de27e95a06"
+}
